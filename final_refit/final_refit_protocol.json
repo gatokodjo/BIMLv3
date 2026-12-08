@@ -1,0 +1,56 @@
+{
+    "Project": "BIMLv3",
+    "Stage": "Final refit protocol",
+    "Frozen_Configuration": "/home/gato/Desktop/research_biml/BIMLv3/final_configuration/frozen_configuration.json",
+    "Frozen_Configuration_SHA256": "7dce11fb273fee0a16498d96e8e095c3aab877febf35dabaadc98bfeeb25e467",
+    "Country_Membership_Source": "/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/country_membership.csv",
+    "Training_Target_Years": [
+        2003,
+        2020
+    ],
+    "Test_Target_Years": [
+        2021,
+        2023
+    ],
+    "Final_Training_Countries": {
+        "Full_35": 40,
+        "Reduced_18": 18,
+        "Limited_9": 9
+    },
+    "Seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+    ],
+    "Hidden_Dimension": 128,
+    "Trainable_Parameters": 71846,
+    "Predictive_Loss": "Huber",
+    "Biological_Weights": [
+        0.0,
+        10.0
+    ],
+    "Batch_Size": 32,
+    "Training_Duration_Policy": "Preserve seed-specific development optimizer updates",
+    "Epoch_Zero_Policy": "Preserve initialization when selected in development",
+    "Normalization_Policy": "Fit using each final training subset only",
+    "Final_Training_Runs": 30,
+    "Total_Optimizer_Updates": 6353,
+    "Integrity_Checks_Passed": 18,
+    "Integrity_Checks_Total": 18,
+    "Model_Training_Performed": false,
+    "Independent_Test_Evaluated": false,
+    "Output_SHA256": {
+        "Full_35_training_index.csv": "e2741204e5de7ee49b3960119dda0fd0e51085dec1e460d4ab67b0ee28844226",
+        "Limited_9_training_index.csv": "ca1ccfffd05703506f46228998935850ff89d0f981d5cd522faca3c78f02a426",
+        "Reduced_18_training_index.csv": "8351d31acc857dc3bc69922697c883d195504e96404ad7e70a8abe0ad41ce433",
+        "configuration_checksum_audit.csv": "a7867f56273511b8075a4365ace92da247ad8fb701a7fd9e6532e673e8045bbe",
+        "final_refit_protocol_audit.csv": "632fc520f0f8d5a510bfdff71d739299759f741a00e17fb1f6d8651824162634",
+        "final_seed_training_schedule.csv": "f2b2c5c45c301037ed6828260e92b7cadad105dd9fbf304d4ac388feb9b5f0b7",
+        "final_training_budget_summary.csv": "3769ad937436afb84e7fed83fca3d525ffa873464a18d397d67ca90073c56ea0",
+        "final_training_data_summary.csv": "21bca8d2e50cf5e56d5789db9a5f1451d9121eb47bc4742df6391acae05f9777",
+        "final_training_membership.csv": "217fc9ac2c9aa7a2ef0a8a9ee66ace734d14133bf54254de4882850e824dbed4",
+        "independent_test_register.csv": "37be9c768106ad963c02ef79fc6d29203d0e168c0397fff10f567f207c96b0e7"
+    }
+}

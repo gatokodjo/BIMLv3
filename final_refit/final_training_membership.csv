@@ -1,0 +1,68 @@
+Data_Level,M49,Country,Training_Observations
+Full_35,24,Angola,18
+Full_35,72,Botswana,18
+Full_35,108,Burundi,18
+Full_35,140,Central African Republic,18
+Full_35,148,Chad,18
+Full_35,174,Comoros,18
+Full_35,178,Congo,18
+Full_35,180,Democratic Republic of the Congo,18
+Full_35,204,Benin,18
+Full_35,226,Equatorial Guinea,18
+Full_35,231,Ethiopia,18
+Full_35,232,Eritrea,18
+Full_35,262,Djibouti,18
+Full_35,266,Gabon,18
+Full_35,270,Gambia,18
+Full_35,288,Ghana,18
+Full_35,324,Guinea,18
+Full_35,384,Côte d'Ivoire,18
+Full_35,430,Liberia,18
+Full_35,450,Madagascar,18
+Full_35,454,Malawi,18
+Full_35,466,Mali,18
+Full_35,478,Mauritania,18
+Full_35,508,Mozambique,18
+Full_35,516,Namibia,18
+Full_35,562,Niger,18
+Full_35,624,Guinea-Bissau,18
+Full_35,646,Rwanda,18
+Full_35,678,Sao Tome and Principe,18
+Full_35,694,Sierra Leone,18
+Full_35,706,Somalia,18
+Full_35,710,South Africa,18
+Full_35,716,Zimbabwe,18
+Full_35,728,South Sudan,18
+Full_35,729,Sudan,18
+Full_35,748,Eswatini,18
+Full_35,768,Togo,18
+Full_35,800,Uganda,18
+Full_35,834,United Republic of Tanzania,18
+Full_35,854,Burkina Faso,18
+Reduced_18,108,Burundi,18
+Reduced_18,148,Chad,18
+Reduced_18,178,Congo,18
+Reduced_18,180,Democratic Republic of the Congo,18
+Reduced_18,231,Ethiopia,18
+Reduced_18,232,Eritrea,18
+Reduced_18,262,Djibouti,18
+Reduced_18,266,Gabon,18
+Reduced_18,450,Madagascar,18
+Reduced_18,478,Mauritania,18
+Reduced_18,562,Niger,18
+Reduced_18,646,Rwanda,18
+Reduced_18,694,Sierra Leone,18
+Reduced_18,706,Somalia,18
+Reduced_18,716,Zimbabwe,18
+Reduced_18,800,Uganda,18
+Reduced_18,834,United Republic of Tanzania,18
+Reduced_18,854,Burkina Faso,18
+Limited_9,148,Chad,18
+Limited_9,231,Ethiopia,18
+Limited_9,266,Gabon,18
+Limited_9,478,Mauritania,18
+Limited_9,562,Niger,18
+Limited_9,646,Rwanda,18
+Limited_9,694,Sierra Leone,18
+Limited_9,706,Somalia,18
+Limited_9,716,Zimbabwe,18

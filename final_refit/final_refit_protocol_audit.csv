@@ -1,0 +1,19 @@
+Check,Passed
+Frozen configuration checksums verified,True
+Six frozen training configurations,True
+Thirty unique seed-specific runs,True
+Full refit contains 720 observations,True
+Reduced refit contains 324 observations,True
+Limited refit contains 162 observations,True
+Original reduced country membership preserved,True
+Original limited country membership preserved,True
+Final country subsets remain nested,True
+External countries excluded from training,True
+Training ends in 2020,True
+Temporal test contains 120 observations,True
+Geographical test contains 15 observations,True
+Selected hidden dimension preserved,True
+Selected predictive loss preserved,True
+Selected biological weights preserved,True
+Epoch-zero selections preserved,True
+Trainable parameter count verified,True

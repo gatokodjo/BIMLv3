@@ -1,0 +1,4 @@
+Data_Level,Training_Countries,Training_Observations,Data_Availability_pct,Temporal_Validation,Geographical_Validation,Target_Year_Min,Target_Year_Max
+Full_35,35,525,100.0,105,15,2003,2017
+Reduced_18,18,270,51.42857142857143,105,15,2003,2017
+Limited_9,9,135,25.714285714285715,105,15,2003,2017

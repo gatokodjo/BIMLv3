@@ -1,0 +1,10 @@
+Validation,Status
+Twenty reduced-data configurations,PASS
+Expected configurations recovered,PASS
+No duplicate checkpoint records,PASS
+Seven epoch-zero configurations,PASS
+Three NN epoch-zero configurations,PASS
+Four BIML epoch-zero configurations,PASS
+Valid selected epoch ranges,PASS
+Finite recorded validation scores,PASS
+All reduced selected checkpoints in history,PASS

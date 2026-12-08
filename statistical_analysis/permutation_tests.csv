@@ -1,0 +1,7 @@
+Data_Level,Training_Countries,Partition,Test_Countries,Mean_MAE_Difference,Method,Permutations,P_Value,Holm_Adjusted_P,Significant_Adjusted_005
+Full_35,40,Geographical_Test,5,0.8360212967994792,Exact paired sign-flip,32,0.1875,0.5625,False
+Full_35,40,Temporal_Test,40,0.28982172607637385,Monte Carlo paired sign-flip,10000,0.21837816218378162,0.5625,False
+Limited_9,9,Geographical_Test,5,0.3064048695122396,Exact paired sign-flip,32,0.625,0.625,False
+Limited_9,9,Temporal_Test,40,0.6408430898299906,Monte Carlo paired sign-flip,10000,0.00019998000199980003,0.0011998800119988001,True
+Reduced_18,18,Geographical_Test,5,-2.455798487782943,Exact paired sign-flip,32,0.0625,0.3125,False
+Reduced_18,18,Temporal_Test,40,-0.43278296163551955,Monte Carlo paired sign-flip,10000,0.06409359064093591,0.3125,False

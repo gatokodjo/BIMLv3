@@ -1,0 +1,79 @@
+Stage,Check,Passed
+Final_Refit_Protocol,Frozen configuration checksums verified,True
+Final_Refit_Protocol,Six frozen training configurations,True
+Final_Refit_Protocol,Thirty unique seed-specific runs,True
+Final_Refit_Protocol,Full refit contains 720 observations,True
+Final_Refit_Protocol,Reduced refit contains 324 observations,True
+Final_Refit_Protocol,Limited refit contains 162 observations,True
+Final_Refit_Protocol,Original reduced country membership preserved,True
+Final_Refit_Protocol,Original limited country membership preserved,True
+Final_Refit_Protocol,Final country subsets remain nested,True
+Final_Refit_Protocol,External countries excluded from training,True
+Final_Refit_Protocol,Training ends in 2020,True
+Final_Refit_Protocol,Temporal test contains 120 observations,True
+Final_Refit_Protocol,Geographical test contains 15 observations,True
+Final_Refit_Protocol,Selected hidden dimension preserved,True
+Final_Refit_Protocol,Selected predictive loss preserved,True
+Final_Refit_Protocol,Selected biological weights preserved,True
+Final_Refit_Protocol,Epoch-zero selections preserved,True
+Final_Refit_Protocol,Trainable parameter count verified,True
+Final_Refit_Execution,Thirty final runs completed,True
+Final_Refit_Execution,No duplicate configurations,True
+Final_Refit_Execution,All scheduled optimizer updates completed,True
+Final_Refit_Execution,Exact per-run update budgets preserved,True
+Final_Refit_Execution,All optimizer updates recorded,True
+Final_Refit_Execution,Seven epoch-zero configurations preserved,True
+Final_Refit_Execution,Epoch-zero model states unchanged,True
+Final_Refit_Execution,Matched models share initialization,True
+Final_Refit_Execution,All checkpoints saved,True
+Final_Refit_Execution,All training losses finite,True
+Final_Refit_Execution,All gradient norms finite,True
+Final_Refit_Execution,Architecture preserved,True
+Final_Refit_Execution,Independent test remains untouched,True
+Independent_Test,Thirty checkpoints evaluated,True
+Independent_Test,Sixty partition-level metric records,True
+Independent_Test,"4,050 independent predictions",True
+Independent_Test,No duplicate predictions,True
+Independent_Test,Exact test membership for every configuration,True
+Independent_Test,Temporal test contains 120 observations,True
+Independent_Test,Geographical test contains 15 observations,True
+Independent_Test,Five seeds per reported condition,True
+Independent_Test,All predictions finite,True
+Independent_Test,All predicted incidences nonnegative,True
+Independent_Test,Checkpoint states unchanged,True
+Independent_Test,Final normalization preserved,True
+Independent_Test,Training and test samples disjoint,True
+Independent_Test,All matched model pairs available,True
+Independent_Test,Epoch-zero matched predictions identical,True
+Statistical_Analysis,Independent evaluation integrity preserved,True
+Statistical_Analysis,"2,025 paired predictions",True
+Statistical_Analysis,135 country-condition error records,True
+Statistical_Analysis,Six bootstrap comparisons,True
+Statistical_Analysis,"60,000 bootstrap repetitions recorded",True
+Statistical_Analysis,Six permutation comparisons,True
+Statistical_Analysis,Valid permutation p-values,True
+Statistical_Analysis,Valid adjusted p-values,True
+Statistical_Analysis,Fifteen geographical exclusion analyses,True
+Statistical_Analysis,Thirty seed-level comparisons,True
+Statistical_Analysis,Five seeds retained in primary analysis,True
+Statistical_Analysis,Bootstrap MAE differences match primary results,True
+Publication_Outputs,Nine publication figures generated,True
+Publication_Outputs,Four formats per figure,True
+Publication_Outputs,Exact required formats for every figure,True
+Publication_Outputs,Thirty-six figure files,True
+Publication_Outputs,No duplicate figure-format records,True
+Publication_Outputs,All figure files exist,True
+Publication_Outputs,Nine TIFF files generated,True
+Publication_Outputs,All TIFF files verified,True
+Publication_Outputs,All TIFF files have 600 DPI resolution,True
+Publication_Outputs,All TIFF files use RGB color mode,True
+Publication_Outputs,All TIFF files use lossless LZW compression,True
+Publication_Outputs,Ten publication tables generated,True
+Publication_Outputs,All table files exist,True
+Publication_Outputs,"All 4,050 primary predictions retained",True
+Publication_Outputs,All six statistical comparisons retained,True
+Publication_Outputs,All thirty final configurations retained,True
+Publication_Outputs,All five seeds retained in primary results,True
+Publication_Outputs,Transfer analysis retains all predictions,True
+Publication_Outputs,Five seeds in all transfer conditions,True
+Publication_Outputs,Figure captions saved,True

@@ -1,0 +1,13 @@
+{
+    "Python": "3.12.12",
+    "Platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "Processor": "",
+    "NumPy": "2.4.3",
+    "Pandas": "2.3.3",
+    "PyTorch": "2.11.0+cpu",
+    "Scikit_Learn": "1.8.0",
+    "Matplotlib": "3.10.8",
+    "CUDA_Available": false,
+    "Torch_CPU_Threads": 4,
+    "Recorded_UTC": "2026-12-07T08:34:24.606107+00:00"
+}

@@ -1,0 +1,2 @@
+Lambda_Bio,Best_Epoch,Last_Epoch,Validation_Score,Optimizer_Updates,Training_Time_s,Source,Seed,Hidden_Dimension,Trainable_Parameters,Model,Predictive_Loss,Predictive_Loss_Scale,Capacity_Source,Data_Level,Training_Countries,Training_Observations,Data_Availability_pct
+10.0,2,22,1.0516987794861818,198,1.9797575009870343,Cell 12B,45,16,1846,BIMLv3,Huber,1.6167667811873756,Cell_15B.4,Reduced_18,18,270,51.42857142857143

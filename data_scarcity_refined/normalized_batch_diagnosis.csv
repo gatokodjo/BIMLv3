@@ -1,0 +1,4 @@
+Data_Level,Static_Max_Abs_Mean,Daily_Max_Abs_Mean,Target_Mean,Target_SD,Static_Finite,Daily_Finite,Target_Finite
+Full_35,5.0351733e-08,1.6358865e-05,1.6348702e-08,0.99999994,True,True,True
+Reduced_18,8.995886e-08,7.169625e-07,-1.7660635e-09,0.99999994,True,True,True
+Limited_9,4.5917652e-08,1.4700665e-06,-7.064254e-09,1.0,True,True,True

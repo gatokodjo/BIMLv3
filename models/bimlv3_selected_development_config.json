@@ -1,0 +1,8 @@
+{
+    "selected_lambda": 100.0,
+    "selection_score": 0.9661530338213392,
+    "checkpoint": "/home/gato/Desktop/research_biml/BIMLv3/models/bimlv3_lambda_100.pt",
+    "matched_nn_checkpoint": "/home/gato/Desktop/research_biml/BIMLv3/models/bimlv3_lambda_0.pt",
+    "external_test_evaluated": false,
+    "configuration_status": "Development selection only"
+}

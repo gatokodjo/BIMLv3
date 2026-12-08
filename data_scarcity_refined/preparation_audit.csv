@@ -1,0 +1,18 @@
+Validation,Status
+Previous robustness experiment validated,PASS
+Full training countries,PASS
+Reduced training countries,PASS
+Limited training countries,PASS
+Correct training observation counts,PASS
+Nested country subsets,PASS
+Complete country training histories,PASS
+Geographical validation countries excluded,PASS
+External countries excluded,PASS
+No future training targets,PASS
+Temporal validation unchanged,PASS
+Geographical validation unchanged,PASS
+Thirty matched configurations,PASS
+Ten existing runs reused,PASS
+Twenty new training runs,PASS
+No duplicate configurations,PASS
+Original trainer preserved,PASS

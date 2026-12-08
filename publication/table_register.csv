@@ -1,0 +1,11 @@
+Table,Rows,Columns,File
+Table_01_predictive_performance,12,12,/home/gato/Desktop/research_biml/BIMLv3/publication/tables/Table_01_predictive_performance.csv
+Table_02_statistical_evidence,6,14,/home/gato/Desktop/research_biml/BIMLv3/publication/tables/Table_02_statistical_evidence.csv
+Table_03_biological_contribution,6,7,/home/gato/Desktop/research_biml/BIMLv3/publication/tables/Table_03_biological_contribution.csv
+Table_04_data_efficiency,12,18,/home/gato/Desktop/research_biml/BIMLv3/publication/tables/Table_04_data_efficiency.csv
+Table_05_country_level_performance,30,9,/home/gato/Desktop/research_biml/BIMLv3/publication/tables/Table_05_country_level_performance.csv
+Table_06_seed_robustness,30,18,/home/gato/Desktop/research_biml/BIMLv3/publication/tables/Table_06_seed_robustness.csv
+Table_07_country_exclusion,15,8,/home/gato/Desktop/research_biml/BIMLv3/publication/tables/Table_07_country_exclusion.csv
+Table_08_training_requirements,6,9,/home/gato/Desktop/research_biml/BIMLv3/publication/tables/Table_08_training_requirements.csv
+Table_09_both_trained_sensitivity,6,9,/home/gato/Desktop/research_biml/BIMLv3/publication/tables/Table_09_both_trained_sensitivity.csv
+Table_10_seen_unseen_transfer,16,10,/home/gato/Desktop/research_biml/BIMLv3/publication/tables/Table_10_seen_unseen_transfer.csv

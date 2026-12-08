@@ -1,0 +1,747 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="944.39952pt" height="353.99952pt" viewBox="0 0 944.39952 353.99952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T11:29:10.086245</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 353.99952 
+L 944.39952 353.99952 
+L 944.39952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 44.802188 303.353714 
+L 332.074402 303.353714 
+L 332.074402 21.558281 
+L 44.802188 21.558281 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m532fb3b308" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m532fb3b308" x="76.832928" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(40.14735 345.3657) rotate(-40)">Cameroon</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m532fb3b308" x="132.635611" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(110.338861 333.29204) rotate(-40)">Kenya</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m532fb3b308" x="188.438295" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(162.568307 336.290343) rotate(-40)">Nigeria</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m532fb3b308" x="244.240978" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(215.290055 338.875554) rotate(-40)">Senegal</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m532fb3b308" x="300.043662" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(272.660137 337.56035) rotate(-40)">Zambia</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 44.802188 303.353714 
+L 332.074402 303.353714 
+" clip-path="url(#p6e28591c95)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_7">
+      <defs>
+       <path id="m894f4f3e69" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m894f4f3e69" x="44.802188" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end" x="37.802188" y="306.773011" transform="rotate(-0 37.802188 306.773011)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 44.802188 246.449532 
+L 332.074402 246.449532 
+" clip-path="url(#p6e28591c95)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m894f4f3e69" x="44.802188" y="246.449532" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end" x="37.802188" y="249.868828" transform="rotate(-0 37.802188 249.868828)">2</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <path d="M 44.802188 189.545349 
+L 332.074402 189.545349 
+" clip-path="url(#p6e28591c95)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m894f4f3e69" x="44.802188" y="189.545349" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end" x="37.802188" y="192.964646" transform="rotate(-0 37.802188 192.964646)">4</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <path d="M 44.802188 132.641167 
+L 332.074402 132.641167 
+" clip-path="url(#p6e28591c95)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m894f4f3e69" x="44.802188" y="132.641167" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end" x="37.802188" y="136.060463" transform="rotate(-0 37.802188 136.060463)">6</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14">
+      <path d="M 44.802188 75.736984 
+L 332.074402 75.736984 
+" clip-path="url(#p6e28591c95)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m894f4f3e69" x="44.802188" y="75.736984" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end" x="37.802188" y="79.156281" transform="rotate(-0 37.802188 79.156281)">8</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(14.798438 173.349748) rotate(-90)">MAE</text>
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(25.99625 252.340373) rotate(-90)">(Cases per 1,000 population at risk)</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 57.860015 303.353714 
+L 76.832928 303.353714 
+L 76.832928 42.250607 
+L 57.860015 42.250607 
+z
+" clip-path="url(#p6e28591c95)" style="fill: #657786"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 113.662699 303.353714 
+L 132.635611 303.353714 
+L 132.635611 204.917268 
+L 113.662699 204.917268 
+z
+" clip-path="url(#p6e28591c95)" style="fill: #657786"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 169.465382 303.353714 
+L 188.438295 303.353714 
+L 188.438295 91.847804 
+L 169.465382 91.847804 
+z
+" clip-path="url(#p6e28591c95)" style="fill: #657786"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 225.268066 303.353714 
+L 244.240978 303.353714 
+L 244.240978 140.331659 
+L 225.268066 140.331659 
+z
+" clip-path="url(#p6e28591c95)" style="fill: #657786"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 281.070749 303.353714 
+L 300.043662 303.353714 
+L 300.043662 221.559869 
+L 281.070749 221.559869 
+z
+" clip-path="url(#p6e28591c95)" style="fill: #657786"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 76.832928 303.353714 
+L 95.80584 303.353714 
+L 95.80584 107.312973 
+L 76.832928 107.312973 
+z
+" clip-path="url(#p6e28591c95)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 132.635611 303.353714 
+L 151.608524 303.353714 
+L 151.608524 206.429896 
+L 132.635611 206.429896 
+z
+" clip-path="url(#p6e28591c95)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 188.438295 303.353714 
+L 207.411207 303.353714 
+L 207.411207 143.826079 
+L 188.438295 143.826079 
+z
+" clip-path="url(#p6e28591c95)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 244.240978 303.353714 
+L 263.21389 303.353714 
+L 263.21389 137.543443 
+L 244.240978 137.543443 
+z
+" clip-path="url(#p6e28591c95)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 300.043662 303.353714 
+L 319.016574 303.353714 
+L 319.016574 224.727588 
+L 300.043662 224.727588 
+z
+" clip-path="url(#p6e28591c95)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 44.802188 303.353714 
+L 44.802188 21.558281 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 44.802188 303.353714 
+L 332.074402 303.353714 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="188.438295" y="15.558281" transform="rotate(-0 188.438295 15.558281)">(a) 40 training countries</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_15">
+     <path d="M 243.735183 36.496875 
+L 261.735183 36.496875 
+L 261.735183 30.196875 
+L 243.735183 30.196875 
+z
+" style="fill: #657786"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="268.935183" y="36.496875" transform="rotate(-0 268.935183 36.496875)">Matched NN</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 243.735183 49.707187 
+L 261.735183 49.707187 
+L 261.735183 43.407187 
+L 243.735183 43.407187 
+z
+" style="fill: #007f86"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="268.935183" y="49.707187" transform="rotate(-0 268.935183 49.707187)">BIMLv3</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_17">
+    <path d="M 347.364747 303.353714 
+L 634.636961 303.353714 
+L 634.636961 21.558281 
+L 347.364747 21.558281 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m532fb3b308" x="379.395487" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(342.709909 345.3657) rotate(-40)">Cameroon</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m532fb3b308" x="435.19817" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(412.90142 333.29204) rotate(-40)">Kenya</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m532fb3b308" x="491.000854" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(465.130866 336.290343) rotate(-40)">Nigeria</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m532fb3b308" x="546.803537" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(517.852614 338.875554) rotate(-40)">Senegal</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m532fb3b308" x="602.606221" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(575.222696 337.56035) rotate(-40)">Zambia</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_6">
+     <g id="line2d_21">
+      <path d="M 347.364747 303.353714 
+L 634.636961 303.353714 
+" clip-path="url(#p157b9b639c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m894f4f3e69" x="347.364747" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_23">
+      <path d="M 347.364747 246.449532 
+L 634.636961 246.449532 
+" clip-path="url(#p157b9b639c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m894f4f3e69" x="347.364747" y="246.449532" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_25">
+      <path d="M 347.364747 189.545349 
+L 634.636961 189.545349 
+" clip-path="url(#p157b9b639c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m894f4f3e69" x="347.364747" y="189.545349" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_27">
+      <path d="M 347.364747 132.641167 
+L 634.636961 132.641167 
+" clip-path="url(#p157b9b639c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m894f4f3e69" x="347.364747" y="132.641167" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_29">
+      <path d="M 347.364747 75.736984 
+L 634.636961 75.736984 
+" clip-path="url(#p157b9b639c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m894f4f3e69" x="347.364747" y="75.736984" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="patch_18">
+    <path d="M 360.422575 303.353714 
+L 379.395487 303.353714 
+L 379.395487 150.092659 
+L 360.422575 150.092659 
+z
+" clip-path="url(#p157b9b639c)" style="fill: #657786"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 416.225258 303.353714 
+L 435.19817 303.353714 
+L 435.19817 222.303135 
+L 416.225258 222.303135 
+z
+" clip-path="url(#p157b9b639c)" style="fill: #657786"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 472.027941 303.353714 
+L 491.000854 303.353714 
+L 491.000854 169.466508 
+L 472.027941 169.466508 
+z
+" clip-path="url(#p157b9b639c)" style="fill: #657786"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 527.830625 303.353714 
+L 546.803537 303.353714 
+L 546.803537 118.111532 
+L 527.830625 118.111532 
+z
+" clip-path="url(#p157b9b639c)" style="fill: #657786"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 583.633308 303.353714 
+L 602.606221 303.353714 
+L 602.606221 210.001216 
+L 583.633308 210.001216 
+z
+" clip-path="url(#p157b9b639c)" style="fill: #657786"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 379.395487 303.353714 
+L 398.368399 303.353714 
+L 398.368399 94.244569 
+L 379.395487 94.244569 
+z
+" clip-path="url(#p157b9b639c)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 435.19817 303.353714 
+L 454.171083 303.353714 
+L 454.171083 135.912187 
+L 435.19817 135.912187 
+z
+" clip-path="url(#p157b9b639c)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 491.000854 303.353714 
+L 509.973766 303.353714 
+L 509.973766 133.19993 
+L 491.000854 133.19993 
+z
+" clip-path="url(#p157b9b639c)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 546.803537 303.353714 
+L 565.77645 303.353714 
+L 565.77645 34.977111 
+L 546.803537 34.977111 
+z
+" clip-path="url(#p157b9b639c)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 602.606221 303.353714 
+L 621.579133 303.353714 
+L 621.579133 122.278239 
+L 602.606221 122.278239 
+z
+" clip-path="url(#p157b9b639c)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 347.364747 303.353714 
+L 347.364747 21.558281 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 347.364747 303.353714 
+L 634.636961 303.353714 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="491.000854" y="15.558281" transform="rotate(-0 491.000854 15.558281)">(b) 18 training countries</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_30">
+    <path d="M 649.927306 303.353714 
+L 937.19952 303.353714 
+L 937.19952 21.558281 
+L 649.927306 21.558281 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_11">
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#m532fb3b308" x="681.958046" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(645.272468 345.3657) rotate(-40)">Cameroon</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#m532fb3b308" x="737.760729" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(715.46398 333.29204) rotate(-40)">Kenya</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#m532fb3b308" x="793.563413" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(767.693425 336.290343) rotate(-40)">Nigeria</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#m532fb3b308" x="849.366096" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(820.415173 338.875554) rotate(-40)">Senegal</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#m532fb3b308" x="905.16878" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(877.785255 337.56035) rotate(-40)">Zambia</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_11">
+     <g id="line2d_36">
+      <path d="M 649.927306 303.353714 
+L 937.19952 303.353714 
+" clip-path="url(#p4892e0a82b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#m894f4f3e69" x="649.927306" y="303.353714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_38">
+      <path d="M 649.927306 246.449532 
+L 937.19952 246.449532 
+" clip-path="url(#p4892e0a82b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#m894f4f3e69" x="649.927306" y="246.449532" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_40">
+      <path d="M 649.927306 189.545349 
+L 937.19952 189.545349 
+" clip-path="url(#p4892e0a82b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#m894f4f3e69" x="649.927306" y="189.545349" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_42">
+      <path d="M 649.927306 132.641167 
+L 937.19952 132.641167 
+" clip-path="url(#p4892e0a82b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#m894f4f3e69" x="649.927306" y="132.641167" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_44">
+      <path d="M 649.927306 75.736984 
+L 937.19952 75.736984 
+" clip-path="url(#p4892e0a82b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.18; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_45">
+      <g>
+       <use xlink:href="#m894f4f3e69" x="649.927306" y="75.736984" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="patch_31">
+    <path d="M 662.985134 303.353714 
+L 681.958046 303.353714 
+L 681.958046 88.389683 
+L 662.985134 88.389683 
+z
+" clip-path="url(#p4892e0a82b)" style="fill: #657786"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 718.787817 303.353714 
+L 737.760729 303.353714 
+L 737.760729 106.624643 
+L 718.787817 106.624643 
+z
+" clip-path="url(#p4892e0a82b)" style="fill: #657786"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 774.5905 303.353714 
+L 793.563413 303.353714 
+L 793.563413 137.06785 
+L 774.5905 137.06785 
+z
+" clip-path="url(#p4892e0a82b)" style="fill: #657786"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 830.393184 303.353714 
+L 849.366096 303.353714 
+L 849.366096 80.715826 
+L 830.393184 80.715826 
+z
+" clip-path="url(#p4892e0a82b)" style="fill: #657786"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 886.195867 303.353714 
+L 905.16878 303.353714 
+L 905.16878 107.924063 
+L 886.195867 107.924063 
+z
+" clip-path="url(#p4892e0a82b)" style="fill: #657786"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 681.958046 303.353714 
+L 700.930958 303.353714 
+L 700.930958 62.276733 
+L 681.958046 62.276733 
+z
+" clip-path="url(#p4892e0a82b)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 737.760729 303.353714 
+L 756.733642 303.353714 
+L 756.733642 131.021965 
+L 737.760729 131.021965 
+z
+" clip-path="url(#p4892e0a82b)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 793.563413 303.353714 
+L 812.536325 303.353714 
+L 812.536325 140.691741 
+L 793.563413 140.691741 
+z
+" clip-path="url(#p4892e0a82b)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 849.366096 303.353714 
+L 868.339009 303.353714 
+L 868.339009 74.44695 
+L 849.366096 74.44695 
+z
+" clip-path="url(#p4892e0a82b)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 905.16878 303.353714 
+L 924.141692 303.353714 
+L 924.141692 155.873973 
+L 905.16878 155.873973 
+z
+" clip-path="url(#p4892e0a82b)" style="fill: #007f86"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 649.927306 303.353714 
+L 649.927306 21.558281 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 649.927306 303.353714 
+L 937.19952 303.353714 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="793.563413" y="15.558281" transform="rotate(-0 793.563413 15.558281)">(c) 9 training countries</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6e28591c95">
+   <rect x="44.802188" y="21.558281" width="287.272214" height="281.795433"/>
+  </clipPath>
+  <clipPath id="p157b9b639c">
+   <rect x="347.364747" y="21.558281" width="287.272214" height="281.795433"/>
+  </clipPath>
+  <clipPath id="p4892e0a82b">
+   <rect x="649.927306" y="21.558281" width="287.272214" height="281.795433"/>
+  </clipPath>
+ </defs>
+</svg>

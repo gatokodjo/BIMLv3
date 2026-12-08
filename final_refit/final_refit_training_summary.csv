@@ -1,0 +1,7 @@
+Data_Level,Model,Countries,Observations,Seeds,Total_Updates,Mean_Updates,Epoch_Zero_Runs,Total_Training_Time_s
+Full_35,BIMLv3,40,720,5,3128,625.6,0,84.39992524299305
+Full_35,Matched_NN,40,720,5,1751,350.2,0,45.31767760097864
+Limited_9,BIMLv3,9,162,5,60,12.0,2,1.71543440700043
+Limited_9,Matched_NN,9,162,5,55,11.0,2,1.7023708760098089
+Reduced_18,BIMLv3,18,324,5,981,196.2,2,26.17464881602791
+Reduced_18,Matched_NN,18,324,5,378,75.6,1,10.274483988032443

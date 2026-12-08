@@ -1,0 +1,63 @@
+Data_Level,M49,Country,Training_Observations
+Full_35,24,Angola,15
+Full_35,108,Burundi,15
+Full_35,140,Central African Republic,15
+Full_35,148,Chad,15
+Full_35,174,Comoros,15
+Full_35,178,Congo,15
+Full_35,180,Democratic Republic of the Congo,15
+Full_35,204,Benin,15
+Full_35,226,Equatorial Guinea,15
+Full_35,231,Ethiopia,15
+Full_35,232,Eritrea,15
+Full_35,262,Djibouti,15
+Full_35,266,Gabon,15
+Full_35,270,Gambia,15
+Full_35,324,Guinea,15
+Full_35,384,Côte d'Ivoire,15
+Full_35,450,Madagascar,15
+Full_35,454,Malawi,15
+Full_35,466,Mali,15
+Full_35,478,Mauritania,15
+Full_35,562,Niger,15
+Full_35,624,Guinea-Bissau,15
+Full_35,646,Rwanda,15
+Full_35,678,Sao Tome and Principe,15
+Full_35,694,Sierra Leone,15
+Full_35,706,Somalia,15
+Full_35,710,South Africa,15
+Full_35,716,Zimbabwe,15
+Full_35,728,South Sudan,15
+Full_35,729,Sudan,15
+Full_35,748,Eswatini,15
+Full_35,768,Togo,15
+Full_35,800,Uganda,15
+Full_35,834,United Republic of Tanzania,15
+Full_35,854,Burkina Faso,15
+Reduced_18,108,Burundi,15
+Reduced_18,148,Chad,15
+Reduced_18,178,Congo,15
+Reduced_18,180,Democratic Republic of the Congo,15
+Reduced_18,231,Ethiopia,15
+Reduced_18,232,Eritrea,15
+Reduced_18,262,Djibouti,15
+Reduced_18,266,Gabon,15
+Reduced_18,450,Madagascar,15
+Reduced_18,478,Mauritania,15
+Reduced_18,562,Niger,15
+Reduced_18,646,Rwanda,15
+Reduced_18,694,Sierra Leone,15
+Reduced_18,706,Somalia,15
+Reduced_18,716,Zimbabwe,15
+Reduced_18,800,Uganda,15
+Reduced_18,834,United Republic of Tanzania,15
+Reduced_18,854,Burkina Faso,15
+Limited_9,148,Chad,15
+Limited_9,231,Ethiopia,15
+Limited_9,266,Gabon,15
+Limited_9,478,Mauritania,15
+Limited_9,562,Niger,15
+Limited_9,646,Rwanda,15
+Limited_9,694,Sierra Leone,15
+Limited_9,706,Somalia,15
+Limited_9,716,Zimbabwe,15

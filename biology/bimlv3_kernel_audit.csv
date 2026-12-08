@@ -1,0 +1,18 @@
+Validation,Status
+Reference parameters recovered,PASS
+Six biological functions recovered,PASS
+Finite biological rates,PASS
+Nonnegative biological rates,PASS
+Positive mosquito mortality,PASS
+Finite rainfall memory,PASS
+Nonnegative rainfall memory,PASS
+Finite biological states,PASS
+Admissible human infection fraction,PASS
+Nonnegative mosquito compartments,PASS
+Mosquito compartment conservation,PASS
+Exact mosquito recurrence,PASS
+Finite biological loss,PASS
+Finite infection pressure,PASS
+Finite biological gradients,PASS
+Nonzero biological gradients,PASS
+Training-only numerical test,PASS

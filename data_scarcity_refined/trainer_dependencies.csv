@@ -1,0 +1,37 @@
+Dependency,Description
+AdamW,type
+BATCH_SIZE09,int | Value: 32
+BIMLv3ForecastNetwork,type
+DAILY_FEATURES08,list
+DEVICE08,device
+DTYPE08,dtype
+GRAD_CLIP09,float | Value: 1.0
+HIDDEN08,int | Value: 128
+HUBER_DELTA12,float | Value: 1.0
+LEARNING_RATE09,float | Value: 0.001
+MAX_EPOCHS09,int | Value: 100
+MIN_DELTA09,float | Value: 0.0001
+PATIENCE09,int | Value: 20
+ReduceLROnPlateau,type
+SEED09,int | Value: 42
+STATIC_FEATURES08,list
+V3_LOSS_MODEL_DIR12,PosixPath
+WEIGHT_DECAY09,float | Value: 0.0001
+architecture_config08,dict
+copy,module
+development08,"DataFrame | Shape: (720, 25)"
+evaluate_bimlv3_09,function
+evaluation_sets09,dict
+geo_val_indices08,"Tensor | Shape: (15,)"
+get_batch08,function
+initial_checkpoint09,dict
+joint_loss12,function
+normalization08,dict
+np,module
+pd,module
+random,module
+temporal_val_indices08,"Tensor | Shape: (105,)"
+time,module
+torch,module
+train_indices08,"Tensor | Shape: (525,)"
+validation_score09,function

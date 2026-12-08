@@ -1,0 +1,16 @@
+Check,Passed
+Thirty checkpoints evaluated,True
+Sixty partition-level metric records,True
+"4,050 independent predictions",True
+No duplicate predictions,True
+Exact test membership for every configuration,True
+Temporal test contains 120 observations,True
+Geographical test contains 15 observations,True
+Five seeds per reported condition,True
+All predictions finite,True
+All predicted incidences nonnegative,True
+Checkpoint states unchanged,True
+Final normalization preserved,True
+Training and test samples disjoint,True
+All matched model pairs available,True
+Epoch-zero matched predictions identical,True

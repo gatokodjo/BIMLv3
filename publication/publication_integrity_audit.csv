@@ -1,0 +1,21 @@
+Check,Passed
+Nine publication figures generated,True
+Four formats per figure,True
+Exact required formats for every figure,True
+Thirty-six figure files,True
+No duplicate figure-format records,True
+All figure files exist,True
+Nine TIFF files generated,True
+All TIFF files verified,True
+All TIFF files have 600 DPI resolution,True
+All TIFF files use RGB color mode,True
+All TIFF files use lossless LZW compression,True
+Ten publication tables generated,True
+All table files exist,True
+"All 4,050 primary predictions retained",True
+All six statistical comparisons retained,True
+All thirty final configurations retained,True
+All five seeds retained in primary results,True
+Transfer analysis retains all predictions,True
+Five seeds in all transfer conditions,True
+Figure captions saved,True

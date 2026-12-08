@@ -1,0 +1,6 @@
+Data_Level,Country_Status,Countries,Observations
+Full_35,Seen_Training_Country,35,105
+Limited_9,Excluded_Training_Country,26,78
+Limited_9,Seen_Training_Country,9,27
+Reduced_18,Excluded_Training_Country,17,51
+Reduced_18,Seen_Training_Country,18,54

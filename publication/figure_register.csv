@@ -1,0 +1,37 @@
+Figure,Name,Description,Format,File_Size_MB,File
+1,independent_predictive_performance,Mean MAE and RMSE with seed-level standard deviations,png,0.5452375411987305,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_01_independent_predictive_performance.png
+1,independent_predictive_performance,Mean MAE and RMSE with seed-level standard deviations,pdf,0.01562786102294922,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_01_independent_predictive_performance.pdf
+1,independent_predictive_performance,Mean MAE and RMSE with seed-level standard deviations,svg,0.048336029052734375,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_01_independent_predictive_performance.svg
+1,independent_predictive_performance,Mean MAE and RMSE with seed-level standard deviations,tiff,1.6360340118408203,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_01_independent_predictive_performance.tiff
+2,statistical_uncertainty,Paired bootstrap intervals and Holm-adjusted p-values,png,0.4010944366455078,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_02_statistical_uncertainty.png
+2,statistical_uncertainty,Paired bootstrap intervals and Holm-adjusted p-values,pdf,0.013932228088378906,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_02_statistical_uncertainty.pdf
+2,statistical_uncertainty,Paired bootstrap intervals and Holm-adjusted p-values,svg,0.015106201171875,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_02_statistical_uncertainty.svg
+2,statistical_uncertainty,Paired bootstrap intervals and Holm-adjusted p-values,tiff,0.7544498443603516,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_02_statistical_uncertainty.tiff
+3,data_efficiency,Absolute MAE and change relative to full training,png,1.0436058044433594,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_03_data_efficiency.png
+3,data_efficiency,Absolute MAE and change relative to full training,pdf,0.01755046844482422,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_03_data_efficiency.pdf
+3,data_efficiency,Absolute MAE and change relative to full training,svg,0.036177635192871094,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_03_data_efficiency.svg
+3,data_efficiency,Absolute MAE and change relative to full training,tiff,1.4439563751220703,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_03_data_efficiency.tiff
+4,biological_consistency,Independent biological equation residual losses,png,0.2410297393798828,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_04_biological_consistency.png
+4,biological_consistency,Independent biological equation residual losses,pdf,0.0124969482421875,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_04_biological_consistency.pdf
+4,biological_consistency,Independent biological equation residual losses,svg,0.02603912353515625,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_04_biological_consistency.svg
+4,biological_consistency,Independent biological equation residual losses,tiff,0.9504070281982422,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_04_biological_consistency.tiff
+5,country_level_generalization,Country-specific MAE for five external countries,png,0.32251644134521484,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_05_country_level_generalization.png
+5,country_level_generalization,Country-specific MAE for five external countries,pdf,0.013753890991210938,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_05_country_level_generalization.pdf
+5,country_level_generalization,Country-specific MAE for five external countries,svg,0.02315807342529297,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_05_country_level_generalization.svg
+5,country_level_generalization,Country-specific MAE for five external countries,tiff,1.3410224914550781,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_05_country_level_generalization.tiff
+6,seed_level_robustness,Paired seed-level MAE differences and training status,png,0.3075828552246094,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_06_seed_level_robustness.png
+6,seed_level_robustness,Paired seed-level MAE differences and training status,pdf,0.018236160278320312,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_06_seed_level_robustness.pdf
+6,seed_level_robustness,Paired seed-level MAE differences and training status,svg,0.024692535400390625,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_06_seed_level_robustness.svg
+6,seed_level_robustness,Paired seed-level MAE differences and training status,tiff,0.6664524078369141,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_06_seed_level_robustness.tiff
+7,country_exclusion_sensitivity,Geographical performance after excluding each test country,png,0.2541322708129883,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_07_country_exclusion_sensitivity.png
+7,country_exclusion_sensitivity,Geographical performance after excluding each test country,pdf,0.013758659362792969,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_07_country_exclusion_sensitivity.pdf
+7,country_exclusion_sensitivity,Geographical performance after excluding each test country,svg,0.024225234985351562,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_07_country_exclusion_sensitivity.svg
+7,country_exclusion_sensitivity,Geographical performance after excluding each test country,tiff,1.2730236053466797,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_07_country_exclusion_sensitivity.tiff
+8,observed_predicted_incidence,Observed versus mean predicted incidence across five seeds,png,1.5565900802612305,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_08_observed_predicted_incidence.png
+8,observed_predicted_incidence,Observed versus mean predicted incidence across five seeds,pdf,0.028901100158691406,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_08_observed_predicted_incidence.pdf
+8,observed_predicted_incidence,Observed versus mean predicted incidence across five seeds,svg,0.16278839111328125,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_08_observed_predicted_incidence.svg
+8,observed_predicted_incidence,Observed versus mean predicted incidence across five seeds,tiff,2.218822479248047,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_08_observed_predicted_incidence.tiff
+9,training_stability_and_cost,"Optimizer budgets, training time and initialization-only runs",png,0.2801046371459961,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_09_training_stability_and_cost.png
+9,training_stability_and_cost,"Optimizer budgets, training time and initialization-only runs",pdf,0.01332855224609375,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_09_training_stability_and_cost.pdf
+9,training_stability_and_cost,"Optimizer budgets, training time and initialization-only runs",svg,0.027497291564941406,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_09_training_stability_and_cost.svg
+9,training_stability_and_cost,"Optimizer budgets, training time and initialization-only runs",tiff,0.9949703216552734,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_09_training_stability_and_cost.tiff

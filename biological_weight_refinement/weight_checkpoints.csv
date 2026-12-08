@@ -1,0 +1,8 @@
+Hidden_Dimension,Predictive_Loss,Predictive_Loss_Scale,Parameters,Lambda_Bio,Checkpoint,Source
+128,Huber,1.6167667811873756,71846,0.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_128/bimlv3_huber_lambda_0.pt,Reused Cell 13C.2
+128,Huber,1.6167667811873756,71846,100.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_128/bimlv3_huber_lambda_100.pt,Reused Cell 13C.2
+128,Huber,1.6167667811873756,71846,1.0,/home/gato/Desktop/research_biml/BIMLv3/biological_weight_refinement/models/bimlv3_huber_lambda_1.pt,Cell 14B
+128,Huber,1.6167667811873756,71846,10.0,/home/gato/Desktop/research_biml/BIMLv3/biological_weight_refinement/models/bimlv3_huber_lambda_10.pt,Cell 14B
+128,Huber,1.6167667811873756,71846,30.0,/home/gato/Desktop/research_biml/BIMLv3/biological_weight_refinement/models/bimlv3_huber_lambda_30.pt,Cell 14B
+128,Huber,1.6167667811873756,71846,300.0,/home/gato/Desktop/research_biml/BIMLv3/biological_weight_refinement/models/bimlv3_huber_lambda_300.pt,Cell 14B
+128,Huber,1.6167667811873756,71846,1000.0,/home/gato/Desktop/research_biml/BIMLv3/biological_weight_refinement/models/bimlv3_huber_lambda_1000.pt,Cell 14B

@@ -1,0 +1,4 @@
+Tensor,Maximum_Absolute_Difference,Status
+static,1.4901161193847656e-08,PASS
+daily,1.4901161193847656e-08,PASS
+target,1.6391277313232422e-06,PASS

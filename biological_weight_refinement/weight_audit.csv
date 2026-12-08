@@ -1,0 +1,22 @@
+Validation,Status
+Seven configurations evaluated,PASS
+Five new configurations trained,PASS
+Two existing configurations reused,PASS
+All biological weights represented,PASS
+No duplicate configurations,PASS
+Architecture fixed,PASS
+Parameter count fixed,PASS
+Predictive loss fixed,PASS
+Correct metric count,PASS
+Correct prediction count,PASS
+No duplicate predictions,PASS
+Identical evaluation samples,PASS
+Finite performance metrics,PASS
+Finite incidence predictions,PASS
+Nonnegative incidence predictions,PASS
+External countries excluded,PASS
+Future test years excluded,PASS
+All checkpoints saved,PASS
+Original trainer preserved,PASS
+Original hidden dimension preserved,PASS
+Selected BIMLv3 constrained,PASS

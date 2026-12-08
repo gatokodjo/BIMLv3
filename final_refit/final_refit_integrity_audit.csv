@@ -1,0 +1,14 @@
+Check,Passed
+Thirty final runs completed,True
+No duplicate configurations,True
+All scheduled optimizer updates completed,True
+Exact per-run update budgets preserved,True
+All optimizer updates recorded,True
+Seven epoch-zero configurations preserved,True
+Epoch-zero model states unchanged,True
+Matched models share initialization,True
+All checkpoints saved,True
+All training losses finite,True
+All gradient norms finite,True
+Architecture preserved,True
+Independent test remains untouched,True

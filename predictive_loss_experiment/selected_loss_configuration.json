@@ -1,0 +1,11 @@
+{
+    "selected_predictive_loss": "MAE",
+    "selected_biological_weight": 100.0,
+    "selected_loss_scale": 1.6803054117616862,
+    "huber_delta": 1.0,
+    "selected_checkpoint": "/home/gato/Desktop/research_biml/BIMLv3/predictive_loss_experiment/models/bimlv3_mae_lambda_100.pt",
+    "validation_score": 0.9656629598706941,
+    "best_nn_predictive_loss": "MAE",
+    "external_test_evaluated": false,
+    "architecture_changed": false
+}

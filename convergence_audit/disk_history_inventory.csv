@@ -1,0 +1,39 @@
+File,Rows,Has_Seed,Seeds,Biological_Weights,Data_Levels
+biological_weight_refinement/weight_history.csv,291,False,,"[0.0, 100.0, 1.0, 10.0, 30.0, 300.0, 1000.0]",
+capacity_loss_experiment/capacity_loss_training_history.csv,452,False,,"[0.0, 100.0]",
+capacity_optimisation/capacity_training_history.csv,262,False,,"[0.0, 100.0]",
+data_scarcity_refined/models/Limited_9/seed_42/lambda_0_history.csv,28,True,[42],[0.0],['Limited_9']
+data_scarcity_refined/models/Limited_9/seed_42/lambda_10_history.csv,29,True,[42],[10.0],['Limited_9']
+data_scarcity_refined/models/Limited_9/seed_43/lambda_0_history.csv,21,True,[43],[0.0],['Limited_9']
+data_scarcity_refined/models/Limited_9/seed_43/lambda_10_history.csv,21,True,[43],[10.0],['Limited_9']
+data_scarcity_refined/models/Limited_9/seed_44/lambda_0_history.csv,22,True,[44],[0.0],['Limited_9']
+data_scarcity_refined/models/Limited_9/seed_44/lambda_10_history.csv,22,True,[44],[10.0],['Limited_9']
+data_scarcity_refined/models/Limited_9/seed_45/lambda_0_history.csv,21,True,[45],[0.0],['Limited_9']
+data_scarcity_refined/models/Limited_9/seed_45/lambda_10_history.csv,21,True,[45],[10.0],['Limited_9']
+data_scarcity_refined/models/Limited_9/seed_46/lambda_0_history.csv,24,True,[46],[0.0],['Limited_9']
+data_scarcity_refined/models/Limited_9/seed_46/lambda_10_history.csv,24,True,[46],[10.0],['Limited_9']
+data_scarcity_refined/models/Reduced_18/seed_42/lambda_0_history.csv,34,True,[42],[0.0],['Reduced_18']
+data_scarcity_refined/models/Reduced_18/seed_42/lambda_10_history.csv,74,True,[42],[10.0],['Reduced_18']
+data_scarcity_refined/models/Reduced_18/seed_43/lambda_0_history.csv,21,True,[43],[0.0],['Reduced_18']
+data_scarcity_refined/models/Reduced_18/seed_43/lambda_10_history.csv,21,True,[43],[10.0],['Reduced_18']
+data_scarcity_refined/models/Reduced_18/seed_44/lambda_0_history.csv,31,True,[44],[0.0],['Reduced_18']
+data_scarcity_refined/models/Reduced_18/seed_44/lambda_10_history.csv,21,True,[44],[10.0],['Reduced_18']
+data_scarcity_refined/models/Reduced_18/seed_45/lambda_0_history.csv,33,True,[45],[0.0],['Reduced_18']
+data_scarcity_refined/models/Reduced_18/seed_45/lambda_10_history.csv,30,True,[45],[10.0],['Reduced_18']
+data_scarcity_refined/models/Reduced_18/seed_46/lambda_0_history.csv,28,True,[46],[0.0],['Reduced_18']
+data_scarcity_refined/models/Reduced_18/seed_46/lambda_10_history.csv,68,True,[46],[10.0],['Reduced_18']
+data_scarcity_refined/scarcity_new_training_history.csv,594,True,"[42, 43, 44, 45, 46]","[0.0, 10.0]","['Reduced_18', 'Limited_9']"
+multi_seed_robustness/bimlv3_new_training_history.csv,412,True,"[43, 44, 45, 46]","[0.0, 10.0]",
+multi_seed_robustness/seed_43/lambda_0_history.csv,59,True,[43],[0.0],
+multi_seed_robustness/seed_43/lambda_10_history.csv,76,True,[43],[10.0],
+multi_seed_robustness/seed_44/lambda_0_history.csv,42,True,[44],[0.0],
+multi_seed_robustness/seed_44/lambda_10_history.csv,65,True,[44],[10.0],
+multi_seed_robustness/seed_45/lambda_0_history.csv,52,True,[45],[0.0],
+multi_seed_robustness/seed_45/lambda_10_history.csv,56,True,[45],[10.0],
+multi_seed_robustness/seed_46/lambda_0_history.csv,26,True,[46],[0.0],
+multi_seed_robustness/seed_46/lambda_10_history.csv,36,True,[46],[10.0],
+predictive_loss_experiment/predictive_loss_history.csv,238,False,,"[0.0, 100.0]",
+results/bimlv3_initial_training_history.csv,34,False,,,
+results/bimlv3_weight_experiment_history.csv,131,False,,"[0.0, 1.0, 10.0, 100.0]",
+results/rwanda_sensitivity/BIMLv3_history.csv,27,False,,,
+results/rwanda_sensitivity/NN_history.csv,52,False,,,

@@ -1,0 +1,7 @@
+Data_Level,Model,Seeds,Mean_Development_Best_Epoch,Mean_Final_Updates,Total_Final_Updates,Epoch_Zero_Runs
+Full_35,BIMLv3,5,36.8,625.6,3128,0
+Full_35,Matched_NN,5,20.6,350.2,1751,0
+Limited_9,BIMLv3,5,2.4,12.0,60,2
+Limited_9,Matched_NN,5,2.2,11.0,55,2
+Reduced_18,BIMLv3,5,21.8,196.2,981,2
+Reduced_18,Matched_NN,5,8.4,75.6,378,1

@@ -1,0 +1,13 @@
+Hidden_Dimension,Predictive_Loss,Predictive_Loss_Scale,Parameters,Lambda_Bio,Checkpoint
+16,Huber,1.6167667811873756,1846,0.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_16/bimlv3_huber_lambda_0.pt
+16,Huber,1.6167667811873756,1846,100.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_16/bimlv3_huber_lambda_100.pt
+16,MAE,1.6803054117616862,1846,0.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_16/bimlv3_mae_lambda_0.pt
+16,MAE,1.6803054117616862,1846,100.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_16/bimlv3_mae_lambda_100.pt
+64,Huber,1.6167667811873756,19558,0.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_64/bimlv3_huber_lambda_0.pt
+64,Huber,1.6167667811873756,19558,100.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_64/bimlv3_huber_lambda_100.pt
+64,MAE,1.6803054117616862,19558,0.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_64/bimlv3_mae_lambda_0.pt
+64,MAE,1.6803054117616862,19558,100.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_64/bimlv3_mae_lambda_100.pt
+128,Huber,1.6167667811873756,71846,0.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_128/bimlv3_huber_lambda_0.pt
+128,Huber,1.6167667811873756,71846,100.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_128/bimlv3_huber_lambda_100.pt
+128,MAE,1.6803054117616862,71846,0.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_128/bimlv3_mae_lambda_0.pt
+128,MAE,1.6803054117616862,71846,100.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_128/bimlv3_mae_lambda_100.pt

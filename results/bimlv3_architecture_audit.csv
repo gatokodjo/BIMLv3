@@ -1,0 +1,20 @@
+Validation,Status
+720 development samples prepared,PASS
+525 internal training samples,PASS
+105 temporal validation samples,PASS
+15 geographical validation samples,PASS
+External test countries excluded,PASS
+No future test years prepared,PASS
+Finite model inputs,PASS
+Valid sequence lengths,PASS
+Finite joint loss,PASS
+Finite predictions,PASS
+Admissible human infection fraction,PASS
+Nonnegative mosquito states,PASS
+Mosquito compartment conservation,PASS
+Exact recurrence within float32 tolerance,PASS
+Predictive loss reaches biological states,PASS
+Predictive loss reaches mosquito initialization,PASS
+Biological loss reaches biological states,PASS
+Biological loss reaches shared encoder,PASS
+Finite parameter gradients,PASS

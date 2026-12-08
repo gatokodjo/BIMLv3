@@ -1,0 +1,10 @@
+Figure,Name,Width_px,Height_px,DPI_X,DPI_Y,Color_Mode,Compression,File_Size_MB,Verified,File
+1,independent_predictive_performance,6669,4569,600.0,600.0,RGB,LZW,1.6360340118408203,True,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_01_independent_predictive_performance.tiff
+2,statistical_uncertainty,6069,3189,600.0,600.0,RGB,LZW,0.7544498443603516,True,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_02_statistical_uncertainty.tiff
+3,data_efficiency,6669,4569,600.0,600.0,RGB,LZW,1.4439563751220703,True,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_03_data_efficiency.tiff
+4,biological_consistency,6669,2829,600.0,600.0,RGB,LZW,0.9504070281982422,True,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_04_biological_consistency.tiff
+5,country_level_generalization,7869,2949,600.0,600.0,RGB,LZW,1.3410224914550781,True,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_05_country_level_generalization.tiff
+6,seed_level_robustness,6669,2949,600.0,600.0,RGB,LZW,0.6664524078369141,True,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_06_seed_level_robustness.tiff
+7,country_exclusion_sensitivity,7269,2949,600.0,600.0,RGB,LZW,1.2730236053466797,True,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_07_country_exclusion_sensitivity.tiff
+8,observed_predicted_incidence,7219,4869,600.0,600.0,RGB,LZW,2.218822479248047,True,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_08_observed_predicted_incidence.tiff
+9,training_stability_and_cost,7869,2709,600.0,600.0,RGB,LZW,0.9949703216552734,True,/home/gato/Desktop/research_biml/BIMLv3/publication/figures/Figure_09_training_stability_and_cost.tiff

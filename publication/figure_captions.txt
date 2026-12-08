@@ -1,0 +1,62 @@
+FIGURE 1.
+Independent predictive performance of BIMLv3 and the
+matched neural network across three training-data conditions.
+Bars represent means across five random seeds and error
+bars represent one standard deviation. The common temporal
+test contains 120 country-year observations from 40
+development countries. The external geographical test
+contains 15 observations from five held-out countries.
+
+FIGURE 2.
+Paired MAE improvements of BIMLv3 relative to the matched
+neural network. Intervals represent 95% percentile
+country-cluster bootstrap intervals based on 10,000
+repetitions. P-values are obtained from paired sign-flip
+tests and adjusted across six comparisons using the Holm
+procedure. Positive improvements favor BIMLv3.
+
+FIGURE 3.
+Predictive performance under reduced training-data
+availability. Models are trained using 40, 18 or 9
+countries, corresponding to 100%, 45% and 22.5% of the
+full training observations. Relative changes are computed
+against the full-training condition of the same model.
+
+FIGURE 4.
+Mean biological equation residual losses on independent
+test observations. Lower values indicate greater consistency
+with the prescribed governing equations. The logarithmic
+scale illustrates differences across several orders of
+magnitude.
+
+FIGURE 5.
+Country-specific geographical predictive performance for
+Cameroon, Kenya, Nigeria, Senegal and Zambia. Values
+represent mean MAE across five random seeds.
+
+FIGURE 6.
+Seed-level paired MAE differences between BIMLv3 and the
+matched neural network. Positive values favor BIMLv3.
+Open diamonds identify pairs involving at least one
+initialization-only configuration. Horizontal solid lines
+represent mean paired differences.
+
+FIGURE 7.
+Sensitivity of geographical MAE improvement to exclusion
+of individual held-out countries from evaluation. Models
+are not retrained. Positive values favor BIMLv3.
+
+FIGURE 8.
+Observed and predicted annual malaria incidence across
+training-data conditions. Predictions are averaged across
+the five frozen seeds for descriptive visualization.
+The dashed diagonal represents perfect agreement.
+These ensemble visualizations are distinct from the
+primary mean-of-seed performance estimates.
+
+FIGURE 9.
+Training requirements and stability of the frozen final
+configurations. Error bars represent seed-level standard
+deviations. Initialization-only configurations correspond
+to zero optimizer updates selected during development.
+Training times are specific to the experimental hardware.

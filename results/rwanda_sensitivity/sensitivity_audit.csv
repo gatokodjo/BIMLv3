@@ -1,0 +1,16 @@
+Validation,Status
+Original predictions reused,PASS
+Three experiments completed,PASS
+Three models evaluated,PASS
+Eighteen performance records,PASS
+510 retained training samples,PASS
+102 retained temporal samples,PASS
+15 unchanged geographical samples,PASS
+Rwanda excluded from training,PASS
+Rwanda excluded from experiment C,PASS
+External countries not evaluated,PASS
+Future test years not evaluated,PASS
+Finite predictions,PASS
+Nonnegative predictions,PASS
+No duplicate predictions,PASS
+Two new neural model fits,PASS

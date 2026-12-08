@@ -1,0 +1,36 @@
+M49,Country,Full_35,Limited_9,Reduced_18
+24,Angola,True,False,False
+108,Burundi,True,False,True
+140,Central African Republic,True,False,False
+148,Chad,True,True,True
+174,Comoros,True,False,False
+178,Congo,True,False,True
+180,Democratic Republic of the Congo,True,False,True
+204,Benin,True,False,False
+226,Equatorial Guinea,True,False,False
+231,Ethiopia,True,True,True
+232,Eritrea,True,False,True
+262,Djibouti,True,False,True
+266,Gabon,True,True,True
+270,Gambia,True,False,False
+324,Guinea,True,False,False
+384,Côte d'Ivoire,True,False,False
+450,Madagascar,True,False,True
+454,Malawi,True,False,False
+466,Mali,True,False,False
+478,Mauritania,True,True,True
+562,Niger,True,True,True
+624,Guinea-Bissau,True,False,False
+646,Rwanda,True,True,True
+678,Sao Tome and Principe,True,False,False
+694,Sierra Leone,True,True,True
+706,Somalia,True,True,True
+710,South Africa,True,False,False
+716,Zimbabwe,True,True,True
+728,South Sudan,True,False,False
+729,Sudan,True,False,False
+748,Eswatini,True,False,False
+768,Togo,True,False,False
+800,Uganda,True,False,True
+834,United Republic of Tanzania,True,False,True
+854,Burkina Faso,True,False,True

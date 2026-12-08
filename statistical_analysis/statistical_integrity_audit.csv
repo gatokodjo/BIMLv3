@@ -1,0 +1,13 @@
+Check,Passed
+Independent evaluation integrity preserved,True
+"2,025 paired predictions",True
+135 country-condition error records,True
+Six bootstrap comparisons,True
+"60,000 bootstrap repetitions recorded",True
+Six permutation comparisons,True
+Valid permutation p-values,True
+Valid adjusted p-values,True
+Fifteen geographical exclusion analyses,True
+Thirty seed-level comparisons,True
+Five seeds retained in primary analysis,True
+Bootstrap MAE differences match primary results,True

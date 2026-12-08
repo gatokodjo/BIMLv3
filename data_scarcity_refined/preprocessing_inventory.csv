@@ -1,0 +1,50 @@
+Object,Type,Description
+daily_df,DataFrame,"Shape: (394470, 9)"
+daily_country_col,str,Country
+target_col,str,Incidence
+daily_calendar,DataFrame,"Shape: (394470, 2)"
+daily_complete,bool,True
+FIRST_TARGET_YEAR,int,2003
+daily_v3,DataFrame,"Shape: (394470, 9)"
+forcing_index_v3,DataFrame,"Shape: (1080, 7)"
+expected_target,float64,176.742192
+StandardScaler,type,"(*, copy=True, with_mean=True, with_std=True)"
+GAM_TARGET,str,Target_Change
+feature,str,Temperature_Mean_C
+daily_pressure07,Tensor,"Shape: (365,)"
+tensor,Tensor,"Shape: (365, 3)"
+static_raw08,ndarray,"Shape: (720, 8)"
+static_mean08,ndarray,"Shape: (8,)"
+static_std08,ndarray,"Shape: (8,)"
+static_normalized08,ndarray,"Shape: (720, 8)"
+target_raw08,ndarray,"Shape: (720,)"
+target_mean08,float,-4.915887072213333
+target_std08,float,27.564760502502516
+target_normalized08,ndarray,"Shape: (720,)"
+daily_raw08,ndarray,"Shape: (720, 366, 5)"
+training_daily_mask08,ndarray,"Shape: (720, 366)"
+daily_training_values08,ndarray,"Shape: (191765, 5)"
+daily_mean08,ndarray,"Shape: (5,)"
+daily_std08,ndarray,"Shape: (5,)"
+daily_normalized08,ndarray,"Shape: (720, 366, 5)"
+tensor08,function,(array)
+tensors08,dict,"Dictionary keys: ['static', 'daily', 'temperature', 'rainfall_memory', 'mask', 'lengths', 'mosquito_A', 'mosquito_C', 'target', 'current_incidence', 'target_incidence', 'a', 'b', 'c', 'mu', 'sigma']"
+normalization08,dict,"Dictionary keys: ['static_mean', 'static_std', 'daily_mean', 'daily_std', 'target_mean', 'target_std']"
+fit_normalization11,function,(indices)
+get_normalized_batch11,function,"(indices, norm)"
+normalization_batch11,dict,"Dictionary keys: ['static', 'daily', 'temperature', 'rainfall_memory', 'mask', 'lengths', 'mosquito_A', 'mosquito_C', 'target', 'current_incidence', 'target_incidence', 'a', 'b', 'c', 'mu', 'sigma']"
+normalization_errors11,dict,"Dictionary keys: ['Static', 'Daily', 'Target']"
+raw_target11,Tensor,"Shape: (510,)"
+normalized11,dict,"Dictionary keys: ['static', 'daily', 'temperature', 'rainfall_memory', 'mask', 'lengths', 'mosquito_A', 'mosquito_C', 'target', 'current_incidence', 'target_incidence', 'a', 'b', 'c', 'mu', 'sigma']"
+fit_subset_normalization11,function,(indices)
+static_mean_error,float,3.355520661330047e-08
+daily_mean_error,float,3.427046380011234e-08
+target_mean_error,float,0.0
+normalization_audit11,DataFrame,"Shape: (6, 5)"
+loss_scales12,dict,"Dictionary keys: ['MSE', 'Huber', 'MAE']"
+scale12,float,1.6803054117616862
+scale13c,float,1.6803054117616862
+LOSS_SCALE14,float,1.6167667811873756
+LOSS_SCALE15,float,1.6167667811873756
+scale_values15,ndarray,"Shape: (1,)"
+LOSS_SCALE15b,float,1.6167667811873756

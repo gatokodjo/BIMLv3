@@ -1,0 +1,41 @@
+{
+    "Project": "BIMLv3",
+    "Status": "Experimental_pipeline_completed",
+    "Study_Countries": 45,
+    "Study_Period": "2000\u20132023",
+    "Independent_Test_Period": "2021\u20132023",
+    "Training_Country_Conditions": [
+        40,
+        18,
+        9
+    ],
+    "Training_Observation_Conditions": [
+        720,
+        324,
+        162
+    ],
+    "External_Test_Countries": 5,
+    "Seeds_Per_Configuration": 5,
+    "Final_Configurations": 30,
+    "Trained_Configurations": 23,
+    "Initialization_Only_Configurations": 7,
+    "Total_Optimizer_Updates": 6353,
+    "Independent_Predictions": 4050,
+    "Positive_Predictive_Conditions": 4,
+    "Statistically_Significant_Conditions": 1,
+    "Biological_Improvement_Conditions": 6,
+    "Publication_Figures": 9,
+    "Figure_Files": 36,
+    "TIFF_Files": 9,
+    "Publication_Tables": 10,
+    "Scientific_Claims": 11,
+    "Documented_Limitations": 12,
+    "Registered_Reproducibility_Files": 224,
+    "Preceding_Integrity_Checks": 78,
+    "Preceding_Integrity_Checks_Passed": 78,
+    "Final_Integrity_Checks": 32,
+    "Final_Integrity_Checks_Passed": 32,
+    "Additional_Training": false,
+    "Test_Based_Optimization": false,
+    "Primary_Results_Modified": false
+}

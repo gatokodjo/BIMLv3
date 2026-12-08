@@ -1,0 +1,8 @@
+Validation,Status
+Exact history file recovered,PASS
+Exact run-summary file recovered,PASS
+Thirty unique run summaries,PASS
+Twenty reduced-data histories,PASS
+Ninety partition-level metric records,PASS
+No duplicate history records,PASS
+No duplicate run summaries,PASS

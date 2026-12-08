@@ -1,0 +1,17 @@
+Validation,Status
+Six configurations evaluated,PASS
+Four new training runs,PASS
+Two MSE configurations reused,PASS
+Eighteen metric records,PASS
+Correct prediction count,PASS
+Identical prediction samples,PASS
+No duplicate predictions,PASS
+Finite predictive metrics,PASS
+Finite predictions,PASS
+Nonnegative incidence predictions,PASS
+External countries excluded,PASS
+Future test years excluded,PASS
+Training-only loss calibration,PASS
+Rwanda retained,PASS
+All checkpoints available,PASS
+Selected configuration constrained,PASS

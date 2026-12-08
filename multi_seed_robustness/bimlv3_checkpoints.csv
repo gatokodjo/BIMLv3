@@ -1,0 +1,11 @@
+Hidden_Dimension,Predictive_Loss,Predictive_Loss_Scale,Parameters,Lambda_Bio,Checkpoint,Source,Seed,Robustness_Source
+128,Huber,1.6167667811873756,71846.0,0.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_128/bimlv3_huber_lambda_0.pt,Reused Cell 13C.2,42,Reused
+128,Huber,1.6167667811873756,71846.0,10.0,/home/gato/Desktop/research_biml/BIMLv3/biological_weight_refinement/models/bimlv3_huber_lambda_10.pt,Cell 14B,42,Reused
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_43/bimlv3_huber_lambda_0.pt,,43,Cell 15A.2
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_43/bimlv3_huber_lambda_10.pt,,43,Cell 15A.2
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_44/bimlv3_huber_lambda_0.pt,,44,Cell 15A.2
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_44/bimlv3_huber_lambda_10.pt,,44,Cell 15A.2
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_45/bimlv3_huber_lambda_0.pt,,45,Cell 15A.2
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_45/bimlv3_huber_lambda_10.pt,,45,Cell 15A.2
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_46/bimlv3_huber_lambda_0.pt,,46,Cell 15A.2
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_46/bimlv3_huber_lambda_10.pt,,46,Cell 15A.2

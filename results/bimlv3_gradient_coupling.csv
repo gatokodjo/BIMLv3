@@ -1,0 +1,5 @@
+Gradient_Path,Gradient_Norm
+Predictive loss -> biological states,0.03537986800074577
+Predictive loss -> initial mosquito density,0.0006327464361675084
+Biological loss -> biological states,0.007062918972223997
+Biological loss -> shared encoder,0.0010142758255824447

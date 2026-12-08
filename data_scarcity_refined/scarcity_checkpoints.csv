@@ -1,0 +1,31 @@
+Hidden_Dimension,Predictive_Loss,Predictive_Loss_Scale,Parameters,Lambda_Bio,Checkpoint,Source,Seed,Robustness_Source,Data_Level,Training_Countries,Training_Observations,Data_Availability_pct,Model,Scarcity_Source
+128,Huber,1.6167667811873756,71846.0,0.0,/home/gato/Desktop/research_biml/BIMLv3/capacity_loss_experiment/models/width_128/bimlv3_huber_lambda_0.pt,Reused Cell 13C.2,42,Reused,Full_35,35,525,100.0,,
+128,Huber,1.6167667811873756,71846.0,10.0,/home/gato/Desktop/research_biml/BIMLv3/biological_weight_refinement/models/bimlv3_huber_lambda_10.pt,Cell 14B,42,Reused,Full_35,35,525,100.0,,
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_43/bimlv3_huber_lambda_0.pt,,43,Cell 15A.2,Full_35,35,525,100.0,,
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_43/bimlv3_huber_lambda_10.pt,,43,Cell 15A.2,Full_35,35,525,100.0,,
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_44/bimlv3_huber_lambda_0.pt,,44,Cell 15A.2,Full_35,35,525,100.0,,
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_44/bimlv3_huber_lambda_10.pt,,44,Cell 15A.2,Full_35,35,525,100.0,,
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_45/bimlv3_huber_lambda_0.pt,,45,Cell 15A.2,Full_35,35,525,100.0,,
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_45/bimlv3_huber_lambda_10.pt,,45,Cell 15A.2,Full_35,35,525,100.0,,
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_46/bimlv3_huber_lambda_0.pt,,46,Cell 15A.2,Full_35,35,525,100.0,,
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/multi_seed_robustness/seed_46/bimlv3_huber_lambda_10.pt,,46,Cell 15A.2,Full_35,35,525,100.0,,
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Reduced_18/seed_42/bimlv3_huber_lambda_0.pt,,42,,Reduced_18,18,270,51.42857142857143,Matched_NN,Cell_15B.2
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Reduced_18/seed_42/bimlv3_huber_lambda_10.pt,,42,,Reduced_18,18,270,51.42857142857143,BIMLv3,Cell_15B.2
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Reduced_18/seed_43/bimlv3_huber_lambda_0.pt,,43,,Reduced_18,18,270,51.42857142857143,Matched_NN,Cell_15B.2
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Reduced_18/seed_43/bimlv3_huber_lambda_10.pt,,43,,Reduced_18,18,270,51.42857142857143,BIMLv3,Cell_15B.2
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Reduced_18/seed_44/bimlv3_huber_lambda_0.pt,,44,,Reduced_18,18,270,51.42857142857143,Matched_NN,Cell_15B.2
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Reduced_18/seed_44/bimlv3_huber_lambda_10.pt,,44,,Reduced_18,18,270,51.42857142857143,BIMLv3,Cell_15B.2
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Reduced_18/seed_45/bimlv3_huber_lambda_0.pt,,45,,Reduced_18,18,270,51.42857142857143,Matched_NN,Cell_15B.2
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Reduced_18/seed_45/bimlv3_huber_lambda_10.pt,,45,,Reduced_18,18,270,51.42857142857143,BIMLv3,Cell_15B.2
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Reduced_18/seed_46/bimlv3_huber_lambda_0.pt,,46,,Reduced_18,18,270,51.42857142857143,Matched_NN,Cell_15B.2
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Reduced_18/seed_46/bimlv3_huber_lambda_10.pt,,46,,Reduced_18,18,270,51.42857142857143,BIMLv3,Cell_15B.2
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Limited_9/seed_42/bimlv3_huber_lambda_0.pt,,42,,Limited_9,9,135,25.714285714285715,Matched_NN,Cell_15B.2
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Limited_9/seed_42/bimlv3_huber_lambda_10.pt,,42,,Limited_9,9,135,25.714285714285715,BIMLv3,Cell_15B.2
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Limited_9/seed_43/bimlv3_huber_lambda_0.pt,,43,,Limited_9,9,135,25.714285714285715,Matched_NN,Cell_15B.2
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Limited_9/seed_43/bimlv3_huber_lambda_10.pt,,43,,Limited_9,9,135,25.714285714285715,BIMLv3,Cell_15B.2
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Limited_9/seed_44/bimlv3_huber_lambda_0.pt,,44,,Limited_9,9,135,25.714285714285715,Matched_NN,Cell_15B.2
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Limited_9/seed_44/bimlv3_huber_lambda_10.pt,,44,,Limited_9,9,135,25.714285714285715,BIMLv3,Cell_15B.2
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Limited_9/seed_45/bimlv3_huber_lambda_0.pt,,45,,Limited_9,9,135,25.714285714285715,Matched_NN,Cell_15B.2
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Limited_9/seed_45/bimlv3_huber_lambda_10.pt,,45,,Limited_9,9,135,25.714285714285715,BIMLv3,Cell_15B.2
+128,Huber,1.6167667811873756,,0.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Limited_9/seed_46/bimlv3_huber_lambda_0.pt,,46,,Limited_9,9,135,25.714285714285715,Matched_NN,Cell_15B.2
+128,Huber,1.6167667811873756,,10.0,/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Limited_9/seed_46/bimlv3_huber_lambda_10.pt,,46,,Limited_9,9,135,25.714285714285715,BIMLv3,Cell_15B.2

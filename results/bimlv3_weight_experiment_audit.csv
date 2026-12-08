@@ -1,0 +1,11 @@
+Validation,Status
+Four configurations evaluated,PASS
+Cell 09 result reused,PASS
+Identical prediction sample identifiers,PASS
+No duplicate predictions,PASS
+Finite predictions,PASS
+Nonnegative predictions,PASS
+External countries excluded,PASS
+External test years excluded,PASS
+All model checkpoints available,PASS
+Selected configuration biologically constrained,PASS

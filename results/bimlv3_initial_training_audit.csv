@@ -1,0 +1,11 @@
+Validation,Status
+Optimizer updates completed,PASS
+Finite training history,PASS
+Best checkpoint saved,PASS
+Best checkpoint restored,PASS
+Correct number of predictions,PASS
+Finite incidence predictions,PASS
+Nonnegative incidence predictions,PASS
+No external test countries evaluated,PASS
+No future test years evaluated,PASS
+Biological constraint active,PASS

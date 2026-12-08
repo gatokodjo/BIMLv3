@@ -1,0 +1,2 @@
+Checkpoint,Seed,Lambda_Bio,Model,Hidden_Dimension,Predictive_Loss,Predictive_Loss_Scale,Scarcity_Source,Data_Level,Training_Countries,Training_Observations,Data_Availability_pct
+/home/gato/Desktop/research_biml/BIMLv3/data_scarcity_refined/models/Reduced_18/seed_45/bimlv3_huber_lambda_0.pt,45,0.0,Matched_NN,128,Huber,1.6167667811873756,Cell_15B.2,Reduced_18,18,270,51.42857142857143

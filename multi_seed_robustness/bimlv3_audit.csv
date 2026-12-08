@@ -1,0 +1,19 @@
+Validation,Status
+Ten matched configurations,PASS
+Eight new training runs,PASS
+Two existing runs reused,PASS
+Five distinct initializations,PASS
+Thirty evaluation records,PASS
+Correct prediction count,PASS
+Identical evaluation samples,PASS
+No duplicate predictions,PASS
+Finite predictive metrics,PASS
+Finite predictions,PASS
+Nonnegative predictions,PASS
+No external countries evaluated,PASS
+No external test years evaluated,PASS
+Original trainer seed unchanged,PASS
+Original initialization unchanged,PASS
+Original output directory unchanged,PASS
+Previous checkpoints preserved,PASS
+All selected checkpoints available,PASS

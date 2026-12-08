@@ -1,0 +1,46 @@
+M49,Country,Geographical_Group,Internal_Group
+24,Angola,Development,Internal_Training
+72,Botswana,Development,Internal_Geo_Validation
+108,Burundi,Development,Internal_Training
+120,Cameroon,Geographical_Test,External_Test
+140,Central African Republic,Development,Internal_Training
+148,Chad,Development,Internal_Training
+174,Comoros,Development,Internal_Training
+178,Congo,Development,Internal_Training
+180,Democratic Republic of the Congo,Development,Internal_Training
+204,Benin,Development,Internal_Training
+226,Equatorial Guinea,Development,Internal_Training
+231,Ethiopia,Development,Internal_Training
+232,Eritrea,Development,Internal_Training
+262,Djibouti,Development,Internal_Training
+266,Gabon,Development,Internal_Training
+270,Gambia,Development,Internal_Training
+288,Ghana,Development,Internal_Geo_Validation
+324,Guinea,Development,Internal_Training
+384,Côte d'Ivoire,Development,Internal_Training
+404,Kenya,Geographical_Test,External_Test
+430,Liberia,Development,Internal_Geo_Validation
+450,Madagascar,Development,Internal_Training
+454,Malawi,Development,Internal_Training
+466,Mali,Development,Internal_Training
+478,Mauritania,Development,Internal_Training
+508,Mozambique,Development,Internal_Geo_Validation
+516,Namibia,Development,Internal_Geo_Validation
+562,Niger,Development,Internal_Training
+566,Nigeria,Geographical_Test,External_Test
+624,Guinea-Bissau,Development,Internal_Training
+646,Rwanda,Development,Internal_Training
+678,Sao Tome and Principe,Development,Internal_Training
+686,Senegal,Geographical_Test,External_Test
+694,Sierra Leone,Development,Internal_Training
+706,Somalia,Development,Internal_Training
+710,South Africa,Development,Internal_Training
+716,Zimbabwe,Development,Internal_Training
+728,South Sudan,Development,Internal_Training
+729,Sudan,Development,Internal_Training
+748,Eswatini,Development,Internal_Training
+768,Togo,Development,Internal_Training
+800,Uganda,Development,Internal_Training
+834,United Republic of Tanzania,Development,Internal_Training
+854,Burkina Faso,Development,Internal_Training
+894,Zambia,Geographical_Test,External_Test

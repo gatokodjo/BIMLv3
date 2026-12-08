@@ -1,0 +1,20 @@
+Validation,Status
+Twenty new training runs,PASS
+Thirty total configurations,PASS
+Ninety evaluation records,PASS
+Correct total prediction count,PASS
+No duplicate configurations,PASS
+No duplicate predictions,PASS
+Five seeds per model and data level,PASS
+Finite predictive metrics,PASS
+Finite biological residuals,PASS
+Finite predictions,PASS
+Nonnegative predictions,PASS
+External countries protected,PASS
+External test years protected,PASS
+Original training indices preserved,PASS
+Original normalization preserved,PASS
+Previous checkpoints preserved,PASS
+All new checkpoints available,PASS
+Subset preprocessing verified,PASS
+Trainer preflight passed,PASS

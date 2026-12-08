@@ -1,0 +1,316 @@
+Data_Level,Sample_ID,M49,Country,Target_Year,Country_Status
+Full_35,15,24,Angola,2018,Seen_Training_Country
+Full_35,16,24,Angola,2019,Seen_Training_Country
+Full_35,17,24,Angola,2020,Seen_Training_Country
+Full_35,57,108,Burundi,2018,Seen_Training_Country
+Full_35,58,108,Burundi,2019,Seen_Training_Country
+Full_35,59,108,Burundi,2020,Seen_Training_Country
+Full_35,99,140,Central African Republic,2018,Seen_Training_Country
+Full_35,100,140,Central African Republic,2019,Seen_Training_Country
+Full_35,101,140,Central African Republic,2020,Seen_Training_Country
+Full_35,120,148,Chad,2018,Seen_Training_Country
+Full_35,121,148,Chad,2019,Seen_Training_Country
+Full_35,122,148,Chad,2020,Seen_Training_Country
+Full_35,141,174,Comoros,2018,Seen_Training_Country
+Full_35,142,174,Comoros,2019,Seen_Training_Country
+Full_35,143,174,Comoros,2020,Seen_Training_Country
+Full_35,162,178,Congo,2018,Seen_Training_Country
+Full_35,163,178,Congo,2019,Seen_Training_Country
+Full_35,164,178,Congo,2020,Seen_Training_Country
+Full_35,183,180,Democratic Republic of the Congo,2018,Seen_Training_Country
+Full_35,184,180,Democratic Republic of the Congo,2019,Seen_Training_Country
+Full_35,185,180,Democratic Republic of the Congo,2020,Seen_Training_Country
+Full_35,204,204,Benin,2018,Seen_Training_Country
+Full_35,205,204,Benin,2019,Seen_Training_Country
+Full_35,206,204,Benin,2020,Seen_Training_Country
+Full_35,225,226,Equatorial Guinea,2018,Seen_Training_Country
+Full_35,226,226,Equatorial Guinea,2019,Seen_Training_Country
+Full_35,227,226,Equatorial Guinea,2020,Seen_Training_Country
+Full_35,246,231,Ethiopia,2018,Seen_Training_Country
+Full_35,247,231,Ethiopia,2019,Seen_Training_Country
+Full_35,248,231,Ethiopia,2020,Seen_Training_Country
+Full_35,267,232,Eritrea,2018,Seen_Training_Country
+Full_35,268,232,Eritrea,2019,Seen_Training_Country
+Full_35,269,232,Eritrea,2020,Seen_Training_Country
+Full_35,288,262,Djibouti,2018,Seen_Training_Country
+Full_35,289,262,Djibouti,2019,Seen_Training_Country
+Full_35,290,262,Djibouti,2020,Seen_Training_Country
+Full_35,309,266,Gabon,2018,Seen_Training_Country
+Full_35,310,266,Gabon,2019,Seen_Training_Country
+Full_35,311,266,Gabon,2020,Seen_Training_Country
+Full_35,330,270,Gambia,2018,Seen_Training_Country
+Full_35,331,270,Gambia,2019,Seen_Training_Country
+Full_35,332,270,Gambia,2020,Seen_Training_Country
+Full_35,372,324,Guinea,2018,Seen_Training_Country
+Full_35,373,324,Guinea,2019,Seen_Training_Country
+Full_35,374,324,Guinea,2020,Seen_Training_Country
+Full_35,393,384,Côte d'Ivoire,2018,Seen_Training_Country
+Full_35,394,384,Côte d'Ivoire,2019,Seen_Training_Country
+Full_35,395,384,Côte d'Ivoire,2020,Seen_Training_Country
+Full_35,456,450,Madagascar,2018,Seen_Training_Country
+Full_35,457,450,Madagascar,2019,Seen_Training_Country
+Full_35,458,450,Madagascar,2020,Seen_Training_Country
+Full_35,477,454,Malawi,2018,Seen_Training_Country
+Full_35,478,454,Malawi,2019,Seen_Training_Country
+Full_35,479,454,Malawi,2020,Seen_Training_Country
+Full_35,498,466,Mali,2018,Seen_Training_Country
+Full_35,499,466,Mali,2019,Seen_Training_Country
+Full_35,500,466,Mali,2020,Seen_Training_Country
+Full_35,519,478,Mauritania,2018,Seen_Training_Country
+Full_35,520,478,Mauritania,2019,Seen_Training_Country
+Full_35,521,478,Mauritania,2020,Seen_Training_Country
+Full_35,582,562,Niger,2018,Seen_Training_Country
+Full_35,583,562,Niger,2019,Seen_Training_Country
+Full_35,584,562,Niger,2020,Seen_Training_Country
+Full_35,624,624,Guinea-Bissau,2018,Seen_Training_Country
+Full_35,625,624,Guinea-Bissau,2019,Seen_Training_Country
+Full_35,626,624,Guinea-Bissau,2020,Seen_Training_Country
+Full_35,645,646,Rwanda,2018,Seen_Training_Country
+Full_35,646,646,Rwanda,2019,Seen_Training_Country
+Full_35,647,646,Rwanda,2020,Seen_Training_Country
+Full_35,666,678,Sao Tome and Principe,2018,Seen_Training_Country
+Full_35,667,678,Sao Tome and Principe,2019,Seen_Training_Country
+Full_35,668,678,Sao Tome and Principe,2020,Seen_Training_Country
+Full_35,708,694,Sierra Leone,2018,Seen_Training_Country
+Full_35,709,694,Sierra Leone,2019,Seen_Training_Country
+Full_35,710,694,Sierra Leone,2020,Seen_Training_Country
+Full_35,729,706,Somalia,2018,Seen_Training_Country
+Full_35,730,706,Somalia,2019,Seen_Training_Country
+Full_35,731,706,Somalia,2020,Seen_Training_Country
+Full_35,750,710,South Africa,2018,Seen_Training_Country
+Full_35,751,710,South Africa,2019,Seen_Training_Country
+Full_35,752,710,South Africa,2020,Seen_Training_Country
+Full_35,771,716,Zimbabwe,2018,Seen_Training_Country
+Full_35,772,716,Zimbabwe,2019,Seen_Training_Country
+Full_35,773,716,Zimbabwe,2020,Seen_Training_Country
+Full_35,792,728,South Sudan,2018,Seen_Training_Country
+Full_35,793,728,South Sudan,2019,Seen_Training_Country
+Full_35,794,728,South Sudan,2020,Seen_Training_Country
+Full_35,813,729,Sudan,2018,Seen_Training_Country
+Full_35,814,729,Sudan,2019,Seen_Training_Country
+Full_35,815,729,Sudan,2020,Seen_Training_Country
+Full_35,834,748,Eswatini,2018,Seen_Training_Country
+Full_35,835,748,Eswatini,2019,Seen_Training_Country
+Full_35,836,748,Eswatini,2020,Seen_Training_Country
+Full_35,855,768,Togo,2018,Seen_Training_Country
+Full_35,856,768,Togo,2019,Seen_Training_Country
+Full_35,857,768,Togo,2020,Seen_Training_Country
+Full_35,876,800,Uganda,2018,Seen_Training_Country
+Full_35,877,800,Uganda,2019,Seen_Training_Country
+Full_35,878,800,Uganda,2020,Seen_Training_Country
+Full_35,897,834,United Republic of Tanzania,2018,Seen_Training_Country
+Full_35,898,834,United Republic of Tanzania,2019,Seen_Training_Country
+Full_35,899,834,United Republic of Tanzania,2020,Seen_Training_Country
+Full_35,918,854,Burkina Faso,2018,Seen_Training_Country
+Full_35,919,854,Burkina Faso,2019,Seen_Training_Country
+Full_35,920,854,Burkina Faso,2020,Seen_Training_Country
+Reduced_18,15,24,Angola,2018,Excluded_Training_Country
+Reduced_18,16,24,Angola,2019,Excluded_Training_Country
+Reduced_18,17,24,Angola,2020,Excluded_Training_Country
+Reduced_18,57,108,Burundi,2018,Seen_Training_Country
+Reduced_18,58,108,Burundi,2019,Seen_Training_Country
+Reduced_18,59,108,Burundi,2020,Seen_Training_Country
+Reduced_18,99,140,Central African Republic,2018,Excluded_Training_Country
+Reduced_18,100,140,Central African Republic,2019,Excluded_Training_Country
+Reduced_18,101,140,Central African Republic,2020,Excluded_Training_Country
+Reduced_18,120,148,Chad,2018,Seen_Training_Country
+Reduced_18,121,148,Chad,2019,Seen_Training_Country
+Reduced_18,122,148,Chad,2020,Seen_Training_Country
+Reduced_18,141,174,Comoros,2018,Excluded_Training_Country
+Reduced_18,142,174,Comoros,2019,Excluded_Training_Country
+Reduced_18,143,174,Comoros,2020,Excluded_Training_Country
+Reduced_18,162,178,Congo,2018,Seen_Training_Country
+Reduced_18,163,178,Congo,2019,Seen_Training_Country
+Reduced_18,164,178,Congo,2020,Seen_Training_Country
+Reduced_18,183,180,Democratic Republic of the Congo,2018,Seen_Training_Country
+Reduced_18,184,180,Democratic Republic of the Congo,2019,Seen_Training_Country
+Reduced_18,185,180,Democratic Republic of the Congo,2020,Seen_Training_Country
+Reduced_18,204,204,Benin,2018,Excluded_Training_Country
+Reduced_18,205,204,Benin,2019,Excluded_Training_Country
+Reduced_18,206,204,Benin,2020,Excluded_Training_Country
+Reduced_18,225,226,Equatorial Guinea,2018,Excluded_Training_Country
+Reduced_18,226,226,Equatorial Guinea,2019,Excluded_Training_Country
+Reduced_18,227,226,Equatorial Guinea,2020,Excluded_Training_Country
+Reduced_18,246,231,Ethiopia,2018,Seen_Training_Country
+Reduced_18,247,231,Ethiopia,2019,Seen_Training_Country
+Reduced_18,248,231,Ethiopia,2020,Seen_Training_Country
+Reduced_18,267,232,Eritrea,2018,Seen_Training_Country
+Reduced_18,268,232,Eritrea,2019,Seen_Training_Country
+Reduced_18,269,232,Eritrea,2020,Seen_Training_Country
+Reduced_18,288,262,Djibouti,2018,Seen_Training_Country
+Reduced_18,289,262,Djibouti,2019,Seen_Training_Country
+Reduced_18,290,262,Djibouti,2020,Seen_Training_Country
+Reduced_18,309,266,Gabon,2018,Seen_Training_Country
+Reduced_18,310,266,Gabon,2019,Seen_Training_Country
+Reduced_18,311,266,Gabon,2020,Seen_Training_Country
+Reduced_18,330,270,Gambia,2018,Excluded_Training_Country
+Reduced_18,331,270,Gambia,2019,Excluded_Training_Country
+Reduced_18,332,270,Gambia,2020,Excluded_Training_Country
+Reduced_18,372,324,Guinea,2018,Excluded_Training_Country
+Reduced_18,373,324,Guinea,2019,Excluded_Training_Country
+Reduced_18,374,324,Guinea,2020,Excluded_Training_Country
+Reduced_18,393,384,Côte d'Ivoire,2018,Excluded_Training_Country
+Reduced_18,394,384,Côte d'Ivoire,2019,Excluded_Training_Country
+Reduced_18,395,384,Côte d'Ivoire,2020,Excluded_Training_Country
+Reduced_18,456,450,Madagascar,2018,Seen_Training_Country
+Reduced_18,457,450,Madagascar,2019,Seen_Training_Country
+Reduced_18,458,450,Madagascar,2020,Seen_Training_Country
+Reduced_18,477,454,Malawi,2018,Excluded_Training_Country
+Reduced_18,478,454,Malawi,2019,Excluded_Training_Country
+Reduced_18,479,454,Malawi,2020,Excluded_Training_Country
+Reduced_18,498,466,Mali,2018,Excluded_Training_Country
+Reduced_18,499,466,Mali,2019,Excluded_Training_Country
+Reduced_18,500,466,Mali,2020,Excluded_Training_Country
+Reduced_18,519,478,Mauritania,2018,Seen_Training_Country
+Reduced_18,520,478,Mauritania,2019,Seen_Training_Country
+Reduced_18,521,478,Mauritania,2020,Seen_Training_Country
+Reduced_18,582,562,Niger,2018,Seen_Training_Country
+Reduced_18,583,562,Niger,2019,Seen_Training_Country
+Reduced_18,584,562,Niger,2020,Seen_Training_Country
+Reduced_18,624,624,Guinea-Bissau,2018,Excluded_Training_Country
+Reduced_18,625,624,Guinea-Bissau,2019,Excluded_Training_Country
+Reduced_18,626,624,Guinea-Bissau,2020,Excluded_Training_Country
+Reduced_18,645,646,Rwanda,2018,Seen_Training_Country
+Reduced_18,646,646,Rwanda,2019,Seen_Training_Country
+Reduced_18,647,646,Rwanda,2020,Seen_Training_Country
+Reduced_18,666,678,Sao Tome and Principe,2018,Excluded_Training_Country
+Reduced_18,667,678,Sao Tome and Principe,2019,Excluded_Training_Country
+Reduced_18,668,678,Sao Tome and Principe,2020,Excluded_Training_Country
+Reduced_18,708,694,Sierra Leone,2018,Seen_Training_Country
+Reduced_18,709,694,Sierra Leone,2019,Seen_Training_Country
+Reduced_18,710,694,Sierra Leone,2020,Seen_Training_Country
+Reduced_18,729,706,Somalia,2018,Seen_Training_Country
+Reduced_18,730,706,Somalia,2019,Seen_Training_Country
+Reduced_18,731,706,Somalia,2020,Seen_Training_Country
+Reduced_18,750,710,South Africa,2018,Excluded_Training_Country
+Reduced_18,751,710,South Africa,2019,Excluded_Training_Country
+Reduced_18,752,710,South Africa,2020,Excluded_Training_Country
+Reduced_18,771,716,Zimbabwe,2018,Seen_Training_Country
+Reduced_18,772,716,Zimbabwe,2019,Seen_Training_Country
+Reduced_18,773,716,Zimbabwe,2020,Seen_Training_Country
+Reduced_18,792,728,South Sudan,2018,Excluded_Training_Country
+Reduced_18,793,728,South Sudan,2019,Excluded_Training_Country
+Reduced_18,794,728,South Sudan,2020,Excluded_Training_Country
+Reduced_18,813,729,Sudan,2018,Excluded_Training_Country
+Reduced_18,814,729,Sudan,2019,Excluded_Training_Country
+Reduced_18,815,729,Sudan,2020,Excluded_Training_Country
+Reduced_18,834,748,Eswatini,2018,Excluded_Training_Country
+Reduced_18,835,748,Eswatini,2019,Excluded_Training_Country
+Reduced_18,836,748,Eswatini,2020,Excluded_Training_Country
+Reduced_18,855,768,Togo,2018,Excluded_Training_Country
+Reduced_18,856,768,Togo,2019,Excluded_Training_Country
+Reduced_18,857,768,Togo,2020,Excluded_Training_Country
+Reduced_18,876,800,Uganda,2018,Seen_Training_Country
+Reduced_18,877,800,Uganda,2019,Seen_Training_Country
+Reduced_18,878,800,Uganda,2020,Seen_Training_Country
+Reduced_18,897,834,United Republic of Tanzania,2018,Seen_Training_Country
+Reduced_18,898,834,United Republic of Tanzania,2019,Seen_Training_Country
+Reduced_18,899,834,United Republic of Tanzania,2020,Seen_Training_Country
+Reduced_18,918,854,Burkina Faso,2018,Seen_Training_Country
+Reduced_18,919,854,Burkina Faso,2019,Seen_Training_Country
+Reduced_18,920,854,Burkina Faso,2020,Seen_Training_Country
+Limited_9,15,24,Angola,2018,Excluded_Training_Country
+Limited_9,16,24,Angola,2019,Excluded_Training_Country
+Limited_9,17,24,Angola,2020,Excluded_Training_Country
+Limited_9,57,108,Burundi,2018,Excluded_Training_Country
+Limited_9,58,108,Burundi,2019,Excluded_Training_Country
+Limited_9,59,108,Burundi,2020,Excluded_Training_Country
+Limited_9,99,140,Central African Republic,2018,Excluded_Training_Country
+Limited_9,100,140,Central African Republic,2019,Excluded_Training_Country
+Limited_9,101,140,Central African Republic,2020,Excluded_Training_Country
+Limited_9,120,148,Chad,2018,Seen_Training_Country
+Limited_9,121,148,Chad,2019,Seen_Training_Country
+Limited_9,122,148,Chad,2020,Seen_Training_Country
+Limited_9,141,174,Comoros,2018,Excluded_Training_Country
+Limited_9,142,174,Comoros,2019,Excluded_Training_Country
+Limited_9,143,174,Comoros,2020,Excluded_Training_Country
+Limited_9,162,178,Congo,2018,Excluded_Training_Country
+Limited_9,163,178,Congo,2019,Excluded_Training_Country
+Limited_9,164,178,Congo,2020,Excluded_Training_Country
+Limited_9,183,180,Democratic Republic of the Congo,2018,Excluded_Training_Country
+Limited_9,184,180,Democratic Republic of the Congo,2019,Excluded_Training_Country
+Limited_9,185,180,Democratic Republic of the Congo,2020,Excluded_Training_Country
+Limited_9,204,204,Benin,2018,Excluded_Training_Country
+Limited_9,205,204,Benin,2019,Excluded_Training_Country
+Limited_9,206,204,Benin,2020,Excluded_Training_Country
+Limited_9,225,226,Equatorial Guinea,2018,Excluded_Training_Country
+Limited_9,226,226,Equatorial Guinea,2019,Excluded_Training_Country
+Limited_9,227,226,Equatorial Guinea,2020,Excluded_Training_Country
+Limited_9,246,231,Ethiopia,2018,Seen_Training_Country
+Limited_9,247,231,Ethiopia,2019,Seen_Training_Country
+Limited_9,248,231,Ethiopia,2020,Seen_Training_Country
+Limited_9,267,232,Eritrea,2018,Excluded_Training_Country
+Limited_9,268,232,Eritrea,2019,Excluded_Training_Country
+Limited_9,269,232,Eritrea,2020,Excluded_Training_Country
+Limited_9,288,262,Djibouti,2018,Excluded_Training_Country
+Limited_9,289,262,Djibouti,2019,Excluded_Training_Country
+Limited_9,290,262,Djibouti,2020,Excluded_Training_Country
+Limited_9,309,266,Gabon,2018,Seen_Training_Country
+Limited_9,310,266,Gabon,2019,Seen_Training_Country
+Limited_9,311,266,Gabon,2020,Seen_Training_Country
+Limited_9,330,270,Gambia,2018,Excluded_Training_Country
+Limited_9,331,270,Gambia,2019,Excluded_Training_Country
+Limited_9,332,270,Gambia,2020,Excluded_Training_Country
+Limited_9,372,324,Guinea,2018,Excluded_Training_Country
+Limited_9,373,324,Guinea,2019,Excluded_Training_Country
+Limited_9,374,324,Guinea,2020,Excluded_Training_Country
+Limited_9,393,384,Côte d'Ivoire,2018,Excluded_Training_Country
+Limited_9,394,384,Côte d'Ivoire,2019,Excluded_Training_Country
+Limited_9,395,384,Côte d'Ivoire,2020,Excluded_Training_Country
+Limited_9,456,450,Madagascar,2018,Excluded_Training_Country
+Limited_9,457,450,Madagascar,2019,Excluded_Training_Country
+Limited_9,458,450,Madagascar,2020,Excluded_Training_Country
+Limited_9,477,454,Malawi,2018,Excluded_Training_Country
+Limited_9,478,454,Malawi,2019,Excluded_Training_Country
+Limited_9,479,454,Malawi,2020,Excluded_Training_Country
+Limited_9,498,466,Mali,2018,Excluded_Training_Country
+Limited_9,499,466,Mali,2019,Excluded_Training_Country
+Limited_9,500,466,Mali,2020,Excluded_Training_Country
+Limited_9,519,478,Mauritania,2018,Seen_Training_Country
+Limited_9,520,478,Mauritania,2019,Seen_Training_Country
+Limited_9,521,478,Mauritania,2020,Seen_Training_Country
+Limited_9,582,562,Niger,2018,Seen_Training_Country
+Limited_9,583,562,Niger,2019,Seen_Training_Country
+Limited_9,584,562,Niger,2020,Seen_Training_Country
+Limited_9,624,624,Guinea-Bissau,2018,Excluded_Training_Country
+Limited_9,625,624,Guinea-Bissau,2019,Excluded_Training_Country
+Limited_9,626,624,Guinea-Bissau,2020,Excluded_Training_Country
+Limited_9,645,646,Rwanda,2018,Seen_Training_Country
+Limited_9,646,646,Rwanda,2019,Seen_Training_Country
+Limited_9,647,646,Rwanda,2020,Seen_Training_Country
+Limited_9,666,678,Sao Tome and Principe,2018,Excluded_Training_Country
+Limited_9,667,678,Sao Tome and Principe,2019,Excluded_Training_Country
+Limited_9,668,678,Sao Tome and Principe,2020,Excluded_Training_Country
+Limited_9,708,694,Sierra Leone,2018,Seen_Training_Country
+Limited_9,709,694,Sierra Leone,2019,Seen_Training_Country
+Limited_9,710,694,Sierra Leone,2020,Seen_Training_Country
+Limited_9,729,706,Somalia,2018,Seen_Training_Country
+Limited_9,730,706,Somalia,2019,Seen_Training_Country
+Limited_9,731,706,Somalia,2020,Seen_Training_Country
+Limited_9,750,710,South Africa,2018,Excluded_Training_Country
+Limited_9,751,710,South Africa,2019,Excluded_Training_Country
+Limited_9,752,710,South Africa,2020,Excluded_Training_Country
+Limited_9,771,716,Zimbabwe,2018,Seen_Training_Country
+Limited_9,772,716,Zimbabwe,2019,Seen_Training_Country
+Limited_9,773,716,Zimbabwe,2020,Seen_Training_Country
+Limited_9,792,728,South Sudan,2018,Excluded_Training_Country
+Limited_9,793,728,South Sudan,2019,Excluded_Training_Country
+Limited_9,794,728,South Sudan,2020,Excluded_Training_Country
+Limited_9,813,729,Sudan,2018,Excluded_Training_Country
+Limited_9,814,729,Sudan,2019,Excluded_Training_Country
+Limited_9,815,729,Sudan,2020,Excluded_Training_Country
+Limited_9,834,748,Eswatini,2018,Excluded_Training_Country
+Limited_9,835,748,Eswatini,2019,Excluded_Training_Country
+Limited_9,836,748,Eswatini,2020,Excluded_Training_Country
+Limited_9,855,768,Togo,2018,Excluded_Training_Country
+Limited_9,856,768,Togo,2019,Excluded_Training_Country
+Limited_9,857,768,Togo,2020,Excluded_Training_Country
+Limited_9,876,800,Uganda,2018,Excluded_Training_Country
+Limited_9,877,800,Uganda,2019,Excluded_Training_Country
+Limited_9,878,800,Uganda,2020,Excluded_Training_Country
+Limited_9,897,834,United Republic of Tanzania,2018,Excluded_Training_Country
+Limited_9,898,834,United Republic of Tanzania,2019,Excluded_Training_Country
+Limited_9,899,834,United Republic of Tanzania,2020,Excluded_Training_Country
+Limited_9,918,854,Burkina Faso,2018,Excluded_Training_Country
+Limited_9,919,854,Burkina Faso,2019,Excluded_Training_Country
+Limited_9,920,854,Burkina Faso,2020,Excluded_Training_Country

@@ -1,0 +1,11 @@
+Check,Passed
+Complete scarcity experiment,True
+All three data levels represented,True
+Five seeds per selected configuration,True
+Exactly three selected BIMLv3 configurations,True
+Exactly three matched NN configurations,True
+Exactly three optimized NN configurations,True
+Finite selected validation scores,True
+No duplicated training configurations,True
+Biological weights positive for BIMLv3,True
+Biological weights zero for matched NN,True

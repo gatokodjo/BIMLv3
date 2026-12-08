@@ -1,0 +1,37 @@
+{
+    "static_features": [
+        "Incidence_t",
+        "Incidence_t_minus_1",
+        "Incidence_t_minus_2",
+        "Temperature_Mean_C",
+        "Temperature_SD_C",
+        "Rainfall_Total_mm",
+        "Rainfall_SD_mm",
+        "Dry_Day_Fraction"
+    ],
+    "daily_features": [
+        "Temperature",
+        "Log_Rainfall",
+        "Log_Rainfall_Memory",
+        "Season_Sin",
+        "Season_Cos"
+    ],
+    "hidden_dimension": 32,
+    "lambda_bio_initial": 1.0,
+    "trainable_parameters": 5702,
+    "dtype": "float32",
+    "biological_parameters": {
+        "r": 0.005,
+        "B_max": 0.5,
+        "K_P": 5.0,
+        "tau_P": 20.0,
+        "a_max": 0.35,
+        "b_max": 0.5,
+        "c_max": 0.5,
+        "mu_min": 0.03,
+        "mu_extra": 0.12,
+        "sigma_max": 0.15
+    },
+    "optimizer_updates": 0,
+    "external_test_evaluated": false
+}

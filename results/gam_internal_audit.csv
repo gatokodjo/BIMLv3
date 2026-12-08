@@ -1,0 +1,13 @@
+Validation,Status
+945 forecasting samples retained,PASS
+Four GAM predictors,PASS
+No missing GAM inputs,PASS
+Finite GAM inputs,PASS
+525 internal training samples,PASS
+105 temporal validation samples,PASS
+15 geographical validation samples,PASS
+No external countries evaluated,PASS
+No future test years evaluated,PASS
+Finite predictions,PASS
+Nonnegative predictions,PASS
+Correct prediction reconstruction,PASS

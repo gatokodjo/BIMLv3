@@ -1,0 +1,33 @@
+Check,Passed
+All preceding audited stages passed,True
+Forty-five study countries represented,True
+Thirty final configurations,True
+No duplicate final configurations,True
+Five seeds per model and data condition,True
+Correct final training country counts,True
+Correct final training observation counts,True
+All final optimizer budgets respected,True
+Seven initialization-only configurations retained,True
+All independent predictions retained,True
+Independent predictions restricted to 2021–2023,True
+Twelve primary model-condition summaries,True
+Six paired statistical comparisons,True
+Four positive aggregate MAE improvements,True
+One Holm-adjusted significant comparison,True
+Biological residual reduction in all conditions,True
+Eight paired transfer comparisons,True
+Temporal decomposition matches primary results,True
+All fifteen country-exclusion analyses retained,True
+All thirty seed comparisons retained,True
+Nine publication figures,True
+Thirty-six figure files,True
+Nine verified TIFF files,True
+All TIFF resolutions equal 600 DPI,True
+Ten publication tables,True
+All final checkpoints exist,True
+Scientific claims register generated,True
+Methodological limitations documented,True
+Universal superiority not claimed,True
+Final scientific report exists,True
+Reproducibility manifest generated,True
+All registered SHA256 values valid,True

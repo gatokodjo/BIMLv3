@@ -1,0 +1,7 @@
+Data_Level,Hidden_Dimension,Training_Observations,Trainable_Parameters,Status
+Reduced_18,16,270,1846,PASS
+Reduced_18,32,270,5702,PASS
+Reduced_18,64,270,19558,PASS
+Limited_9,16,135,1846,PASS
+Limited_9,32,135,5702,PASS
+Limited_9,64,135,19558,PASS

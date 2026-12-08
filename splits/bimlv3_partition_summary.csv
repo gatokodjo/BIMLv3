@@ -1,0 +1,9 @@
+Partition,Countries,Samples,First_Target_Year,Last_Target_Year
+Training,40,600,2003,2017
+Validation,40,120,2018,2020
+Temporal test,40,120,2021,2023
+Geographical holdout,5,105,2003,2023
+Primary geographical test,5,15,2021,2023
+Internal tuning training,35,525,2003,2017
+Internal temporal validation,35,105,2018,2020
+Internal geographical validation,5,15,2018,2020

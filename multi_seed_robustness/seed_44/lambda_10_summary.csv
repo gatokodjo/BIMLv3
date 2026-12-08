@@ -1,0 +1,2 @@
+Lambda_Bio,Best_Epoch,Last_Epoch,Validation_Score,Optimizer_Updates,Training_Time_s,Source,Seed,Hidden_Dimension,Predictive_Loss,Predictive_Loss_Scale,Robustness_Source
+10.0,44,64,0.8941472971529156,1088,52.05434379799408,Cell 12B,44,128,Huber,1.6167667811873756,Cell 15A.2

@@ -1,0 +1,13 @@
+Validation,Status
+Six reduced country subsets,PASS
+Eighteen reduced-data model runs,PASS
+Full-data results reused,PASS
+Forty-two evaluation records,PASS
+Correct training sample counts,PASS
+Finite predictive metrics,PASS
+No external countries in training subsets,PASS
+No geographical validation countries in training,PASS
+Nested training country subsets,PASS
+Subset-specific normalization verified,PASS
+Fixed temporal validation size,PASS
+Fixed geographical validation size,PASS

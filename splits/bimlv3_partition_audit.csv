@@ -1,0 +1,21 @@
+Validation,Status
+40 development countries,PASS
+5 independent geographical test countries,PASS
+No geographical overlap,PASS
+600 training samples,PASS
+120 validation samples,PASS
+120 temporal test samples,PASS
+105 geographical holdout samples,PASS
+15 primary geographical test samples,PASS
+All 945 samples assigned,PASS
+No unassigned samples,PASS
+No test countries in training,PASS
+No test countries in validation,PASS
+Training precedes validation,PASS
+Validation precedes temporal testing,PASS
+Identical primary test periods,PASS
+Internal tuning countries independent,PASS
+525 internal training samples,PASS
+105 internal temporal validation samples,PASS
+15 internal geographical validation samples,PASS
+No duplicated sample identifiers,PASS

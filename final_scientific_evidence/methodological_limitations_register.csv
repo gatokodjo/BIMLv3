@@ -1,0 +1,13 @@
+Limitation_ID,Category,Description,Implication
+L01,External_test_size,Only five completely held-out countries and fifteen external country-year observations.,External predictive improvements are descriptive and have limited inferential power.
+L02,Training_subset_selection,One nested country subset was evaluated at each reduced-data level.,Training-data quantity cannot be separated fully from country composition.
+L03,Optimization_budget,Matched NN and BIMLv3 use different validation-selected optimizer update budgets.,Comparisons concern optimized learning procedures rather than an isolated loss effect under identical optimization budgets.
+L04,Initialization_only,7 final configurations received zero optimizer updates.,Primary results include validation-selected initialization-only configurations; secondary trained-only results are descriptive.
+L05,Development_unseen,Countries excluded from reduced-data final refitting belong to the broader development set.,Development-unseen performance is not equivalent to fully external geographical validation.
+L06,Statistical_uncertainty,Country-cluster bootstrap intervals are conditional on the selected split and seeds.,Intervals do not quantify uncertainty across all possible training-country selections.
+L07,Permutation_assumptions,Country-level paired sign-flip inference requires appropriate symmetry or exchangeability of paired differences under the null.,Statistical conclusions are conditional on these assumptions.
+L08,Biological_state_validation,Latent biological states are constrained by equations but are not independently validated against biological observations.,"Residual reduction demonstrates equation consistency, not empirical biological accuracy."
+L09,Forecast_information,Forecasts use historical incidence and environmental forcing available at the forecast origin.,"Results represent retrospective rolling one-year-ahead forecasting, not zero-label or fixed-origin multiyear forecasting."
+L10,Comparator_scope,The primary comparator is an architecture-matched neural network.,Results do not establish superiority over all statistical or machine-learning approaches.
+L11,Bootstrap_permutation_difference,Some geographical bootstrap intervals exclude zero while adjusted sign-flip tests are not significant.,Bootstrap intervals and permutation tests must be reported separately without claiming geographical significance.
+L12,Refit_learning_rate,Final refitting replays development-selected learning-rate schedules and optimizer budgets.,"Final training is a frozen refit procedure, not a new validation-driven optimization."

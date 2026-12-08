@@ -1,0 +1,16 @@
+{
+    "hidden_dimension": 128,
+    "trainable_parameters": 71846,
+    "predictive_loss": "Huber",
+    "predictive_loss_scale": 1.6167667811873756,
+    "huber_delta": 1.0,
+    "selected_biological_weight": 10.0,
+    "validation_score": 0.8307703773162796,
+    "selected_checkpoint": "/home/gato/Desktop/research_biml/BIMLv3/biological_weight_refinement/models/bimlv3_huber_lambda_10.pt",
+    "training_samples": 525,
+    "temporal_validation_samples": 105,
+    "geographical_validation_samples": 15,
+    "external_test_evaluated": false,
+    "biological_equations_changed": false,
+    "final_model_frozen": false
+}

@@ -1,0 +1,11 @@
+Variable,Rows,Seeds,Biological_Weights,Data_Levels,Training_Countries
+history_run15,36,[46],[10.0],Not explicitly labelled,Not explicitly labelled
+history15,412,"[43, 44, 45, 46]","[0.0, 10.0]",Not explicitly labelled,Not explicitly labelled
+run_history15b2,24,[46],[10.0],Not explicitly labelled,Not explicitly labelled
+history15b2,594,"[42, 43, 44, 45, 46]","[0.0, 10.0]","['Reduced_18', 'Limited_9']","[18, 9]"
+history15b3,594,"[42, 43, 44, 45, 46]","[0.0, 10.0]","['Reduced_18', 'Limited_9']","[18, 9]"
+selected15b3,24,[46],[10.0],['Limited_9'],[9]
+initial15b3,1,[46],[10.0],['Limited_9'],[9]
+trained15b3,67,[46],[10.0],['Reduced_18'],[18]
+best_row15b3,1,[46],[10.0],['Limited_9'],[9]
+curve15b3,24,[46],[10.0],['Limited_9'],[9]
